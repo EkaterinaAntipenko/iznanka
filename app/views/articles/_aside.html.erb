@@ -1,0 +1,14 @@
+<%# Левая панель ленты: заголовок и фильтры по темам. Выбрать можно несколько %>
+<aside class="iz-feed-aside">
+  <h2 class="iz-feed-aside__title">Что за марка, что за&nbsp;ткань и&nbsp;кто всё это придумал?</h2>
+
+  <div class="iz-filters iz-filters--chips" role="group" aria-label="Фильтры по темам">
+    <span class="iz-filters__label">фильтры</span>
+    <% Article::TOPICS.each do |topic, name| %>
+      <button type="button" class="iz-filters__option" aria-pressed="false"
+              data-filter-target="option" data-value="<%= topic %>" data-action="filter#toggle">
+        <%= name %>
+      </button>
+    <% end %>
+  </div>
+</aside>

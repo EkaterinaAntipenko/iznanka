@@ -1,0 +1,48 @@
+<% content_for :title, @item.name %>
+
+<article class="iz-item">
+  <%# Галерея: клик по миниатюре ставит фото в большое окно, миниатюра становится полупрозрачной %>
+  <div class="iz-gallery" data-controller="gallery">
+    <div class="iz-frame iz-gallery__main">
+      <%= image_tag @item.gallery_urls.first, alt: @item.name, data: { gallery_target: "main" }, fetchpriority: "high" if @item.gallery_urls.any? %>
+    </div>
+    <% if @item.gallery_urls.size > 1 %>
+      <div class="iz-gallery__thumbs">
+        <% @item.gallery_urls.each_with_index do |url, index| %>
+          <button type="button" class="iz-gallery__thumb<%= ' is-active' if index.zero? %>"
+                  aria-label="Фото <%= index + 1 %>" aria-pressed="<%= index.zero? %>"
+                  data-gallery-target="thumb" data-action="gallery#select" data-gallery-url-param="<%= url %>">
+            <%= image_tag url, alt: "", loading: "lazy" %>
+          </button>
+        <% end %>
+      </div>
+    <% end %>
+  </div>
+
+  <div class="iz-item__info">
+    <header class="iz-item__head">
+      <h1 class="iz-item__title"><%= @item.name %></h1>
+      <% if @item.shop_url.present? %>
+        <%= link_to "На сайт бренда", @item.shop_url, class: "iz-item__shop", target: "_blank", rel: "noopener" %>
+      <% end %>
+    </header>
+    <p class="iz-item__brand">
+      <%= link_to @item.brand.name, brand_path(@item.brand) %>
+    </p>
+
+    <%# Раскрывающиеся блоки: «+» у закрытого, клик по раскрытому сворачивает %>
+    <div class="iz-item__blocks">
+      <%= render "calibration/block", number: 0, title: "Детали", id: "item-details" do %>
+        <%= format_paragraph(@item.details.presence || "-") %>
+      <% end %>
+      <%= render "calibration/block", number: 1, title: "Материал", id: "item-material" do %>
+        <% @item.material_rows.each do |label, value| %>
+          <%= label %> - <%= value %><br>
+        <% end %>
+      <% end %>
+      <%= render "calibration/block", number: 2, title: "История", id: "item-story" do %>
+        <%= format_paragraph(@item.story.presence || "-") %>
+      <% end %>
+    </div>
+  </div>
+</article>

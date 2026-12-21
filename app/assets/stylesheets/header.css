@@ -1,0 +1,296 @@
+/* Шапка: «Статьи · Бренды · [лого] · Аутфиты · Калибровка».
+   Закреплена сверху на всех страницах */
+
+/* Высота шапки: поля сверху и снизу + высота лого (лого 139 × 66.229).
+   По ней закреплённые колонки страниц встают под шапку, а не заезжают за неё */
+.iz-site > * {
+  --header-height: calc(2 * 12px + 96px * 66.229 / 139);
+}
+
+.iz-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--paper);
+  padding: 12px var(--gutter);
+}
+
+.iz-header__nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* На телефоне в шапке только лого и бургер, разделы — в меню */
+.iz-header__logo {
+  display: flex;
+  justify-content: center;
+  --logo-width: 96px;
+}
+
+.iz-header__nav > .iz-header__link {
+  display: none;
+}
+
+.iz-header__link {
+  position: relative;
+  font-size: 13px;
+  line-height: 1.786;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* Подчёркивание выбранного раздела «плавно проводится» слева направо */
+.iz-header__link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(50% + 0.44em);
+  height: max(1px, 0.065em);
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.45s var(--ease);
+}
+
+.iz-header__link.is-active::after {
+  transform: scaleX(1);
+}
+
+/* при переходе на страницу раздела линия «дорисовывается» */
+@starting-style {
+  .iz-header__link.is-active::after {
+    transform: scaleX(0);
+  }
+}
+
+@media (hover: hover) {
+  .iz-header__link:hover::after {
+    transform: scaleX(1);
+  }
+}
+
+@media (min-width: 1024px) {
+  .iz-site > * {
+    --header-height: calc(2 * 40 * var(--u) + 66.229 * var(--u));
+  }
+
+  .iz-header {
+    padding: calc(40 * var(--u)) 0;
+  }
+
+  .iz-header__nav {
+    gap: calc(56 * var(--u));
+  }
+
+  .iz-header__logo {
+    --logo-width: calc(139 * var(--u));
+  }
+
+  .iz-header__nav > .iz-header__link {
+    display: inline;
+  }
+
+  /* бургера и меню на десктопе нет */
+  .iz-burger,
+  .iz-menu {
+    display: none !important;
+  }
+
+  .iz-header__link {
+    font-size: max(14px, calc(24 * var(--u)));
+  }
+}
+
+/* ---------- Бургер и мобильное меню ---------- */
+
+.iz-burger,
+.iz-menu__close {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  width: 44px;
+  height: 44px;
+}
+
+.iz-burger {
+  position: absolute;
+  right: calc(var(--gutter) - 10px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.iz-burger__line {
+  display: block;
+  width: 26px;
+  height: 1.5px;
+  background: currentColor;
+}
+
+/* крестик — те же две линии, повёрнутые навстречу */
+.iz-menu__close .iz-burger__line:first-child {
+  transform: translateY(4.25px) rotate(45deg);
+}
+
+.iz-menu__close .iz-burger__line:last-child {
+  transform: translateY(-4.25px) rotate(-45deg);
+}
+
+/* Меню на весь экран с текстурой подложки лого */
+.iz-menu {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 16px var(--gutter) 28px;
+  border: 0;
+  background: var(--plate) var(--menu-texture) center / cover;
+  color: var(--ink);
+  opacity: 0;
+  translate: 0 -12px;
+  transition: opacity 0.3s var(--ease), translate 0.3s var(--ease),
+    display 0.3s allow-discrete, overlay 0.3s allow-discrete;
+}
+
+.iz-menu[open] {
+  display: flex;
+  flex-direction: column;
+  opacity: 1;
+  translate: 0 0;
+}
+
+@starting-style {
+  .iz-menu[open] {
+    opacity: 0;
+    translate: 0 -12px;
+  }
+}
+
+.iz-menu::backdrop {
+  background: transparent;
+}
+
+/* пока меню открыто, страница под ним не прокручивается */
+html:has(.iz-menu[open]) {
+  overflow: hidden;
+}
+
+.iz-menu__top {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 10px;
+}
+
+.iz-menu__logo {
+  --logo-width: 96px;
+}
+
+.iz-menu__close {
+  position: absolute;
+  right: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.iz-menu__main {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 48px;
+}
+
+.iz-menu__link {
+  width: fit-content;
+  font-size: 40px;
+  line-height: 1;
+  letter-spacing: var(--tracking-tight);
+  text-transform: uppercase;
+}
+
+.iz-menu__link.is-active {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.1em;
+}
+
+.iz-menu__extra {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: auto;
+  font-size: 14px;
+  line-height: 1.3;
+  letter-spacing: var(--tracking-tight);
+  text-transform: uppercase;
+}
+
+/* ---------- Логотип ---------- */
+
+.iz-logo {
+  position: relative;
+  display: block;
+  width: var(--logo-width, 139px);
+  aspect-ratio: 139 / 66.229;
+}
+
+.iz-logo > img,
+.iz-logo__texture {
+  position: absolute;
+  max-width: none;
+}
+
+.iz-logo__plate {
+  left: -1.058%;
+  top: 0;
+  width: 101.059%;
+  height: 102.222%;
+}
+
+.iz-logo__quote {
+  width: 21.028%;
+  height: 55.383%;
+}
+
+.iz-logo__quote--left {
+  left: 25.723%;
+  top: 35.294%;
+  transform: scaleY(-1);
+}
+
+.iz-logo__quote--right {
+  left: 53.248%;
+  top: 10.426%;
+  transform: rotate(180deg) scaleY(-1);
+}
+
+.iz-logo__texture {
+  inset: 0;
+  overflow: hidden;
+  -webkit-mask: var(--logo-mask) no-repeat 0 0 / 100% 100%;
+  mask: var(--logo-mask) no-repeat 0 0 / 100% 100%;
+}
+
+.iz-logo__texture img {
+  position: absolute;
+  left: -0.05%;
+  top: 0;
+  width: 100.1%;
+  height: 141.98%;
+  max-width: none;
+}
+
+/* Покачивание при наведении: ±10° скачками, без плавности (кадры ставит logo_controller) */
+.iz-logo[data-tilt="left"] {
+  transform: rotate(-10deg);
+}
+
+.iz-logo[data-tilt="right"] {
+  transform: rotate(10deg);
+}

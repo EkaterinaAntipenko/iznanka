@@ -1,0 +1,89 @@
+/* Подвал: слоган, две колонки ссылок и гигантское «ИЗНАНКА», обрезанное краями экрана */
+
+.iz-footer {
+  position: relative;
+  overflow: hidden;
+  margin-top: 96px;
+  background: var(--paper);
+}
+
+.iz-footer__top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px 16px;
+  padding: 0 var(--gutter);
+}
+
+.iz-footer__slogan {
+  grid-column: 1 / -1;
+  max-width: 11em;
+  font-size: 30px;
+  line-height: 0.904;
+}
+
+.iz-footer__links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 14px;
+  line-height: 1.525;
+  text-transform: uppercase;
+}
+
+@media (hover: hover) {
+  .iz-footer__links a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: max(1px, 0.065em);
+    text-underline-offset: 0.18em;
+  }
+}
+
+/* Ширина надписи в макете — 2227 px на экране 1916 px, поэтому размер шрифта
+   считается от ширины страницы. Высота блока подрезана по высоте заглавных,
+   низ подвала проходит по базовой линии — как в макете. */
+.iz-footer__wordmark {
+  margin: 56px 0 0 50%;
+  width: max-content;
+  transform: translateX(-50%);
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: calc(405.648 / 1916 * 100cqw);
+  line-height: 0.74;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-box: trim-both cap alphabetic;
+}
+
+@media (min-width: 1024px) {
+  .iz-footer {
+    margin-top: calc(159 * var(--u));
+  }
+
+  .iz-footer__top {
+    display: flex;
+    align-items: flex-start;
+    gap: calc(476 * var(--u));
+    width: calc(1916 * var(--u));
+    padding: 0 calc(12 * var(--u));
+  }
+
+  .iz-footer__slogan {
+    flex: 0 0 calc(431 * var(--u));
+    max-width: none;
+    min-height: calc(184 * var(--u));
+    font-size: calc(51.07 * var(--u));
+  }
+
+  .iz-footer__links {
+    font-size: max(13px, calc(22.72 * var(--u)));
+  }
+
+  .iz-footer__links:first-of-type {
+    flex: 0 0 calc(154 * var(--u));
+  }
+
+  /* В макете верх заглавных — на 247 px ниже верха подвала */
+  .iz-footer__wordmark {
+    margin-top: calc(63 * var(--u));
+  }
+}

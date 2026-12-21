@@ -1,0 +1,255 @@
+/*
+ * «Изнанка» — общие стили.
+ *
+ * Макет нарисован на экране 1916 px. На десктопе все размеры считаются в единицах
+ * --u = ширина страницы / 1916, поэтому вёрстка на любом широком экране
+ * повторяет макет в пропорциях. Ниже 1024 px — отдельная мобильная раскладка
+ * (стили пишутся mobile-first, десктоп — в @media (min-width: 1024px)).
+ */
+
+/* --u регистрируем как длину: значение считается один раз на уровне .iz-site
+   и наследуется готовыми пикселями, а не пересчитывается в каждом элементе. */
+@property --u {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 1px;
+}
+
+/* Suisse Intl Black — коммерческий шрифт, в репозиторий не кладём.
+   Если он установлен в системе — берём его, иначе Inter Black. */
+@font-face {
+  font-family: "Suisse Intl Black";
+  src: local("Suisse Intl Black"), local("SuisseIntl-Black"), local("Suisse Int'l Black");
+  font-weight: 900;
+  font-display: swap;
+}
+
+:root {
+  --ink: #000;
+  --paper: #fff;
+  --plate: #e1e2e6;
+
+  --font-text: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: "Suisse Intl Black", "Inter", "Arial Black", sans-serif;
+  --font-inter: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+  --tracking-tight: -0.07em;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+
+  /* мобильные поля */
+  --gutter: 16px;
+
+  interpolate-size: allow-keywords;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-text);
+  font-size: 16px;
+  line-height: 1.25;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4, p, ul, ol, figure, blockquote {
+  margin: 0;
+}
+
+ul, ol {
+  padding: 0;
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* Контейнер всей страницы: от его ширины считается --u. */
+.iz-site {
+  container-type: inline-size;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.iz-site > * {
+  --u: calc(100cqw / 1916);
+}
+
+.iz-main {
+  flex: 1 0 auto;
+}
+
+/* Картинка, заполняющая рамку. Кадрирование из макета задаётся
+   модификаторами --contain и инлайновыми переменными --crop-*. */
+.iz-frame {
+  position: relative;
+  overflow: hidden;
+}
+
+/* картинки пока нет — рамка с текстурой подложки лого */
+.iz-frame--empty {
+  background: var(--plate) var(--frame-texture) center / cover;
+}
+
+.iz-frame > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.iz-frame--contain > img {
+  object-fit: contain;
+}
+
+.iz-frame--crop > img {
+  inset: auto;
+  max-width: none;
+  object-fit: fill;
+  left: var(--crop-left, 0);
+  top: var(--crop-top, 0);
+  width: var(--crop-width, 100%);
+  height: var(--crop-height, 100%);
+}
+
+/* Плотный трекинг −7 % из макета. letter-spacing в em наследуется уже посчитанным
+   в px от размера родителя, поэтому задаём его каждому элементу внутри блока —
+   тогда у крупного заголовка и мелкой подписи трекинг пропорционален их кеглю. */
+:where(.iz-filters, .iz-feed-aside, .iz-brand-card, .iz-footer__top, .iz-longread, .iz-brands, .iz-catalog, .iz-page),
+:where(.iz-filters, .iz-feed-aside, .iz-brand-card, .iz-footer__top, .iz-longread, .iz-brands, .iz-catalog, .iz-page) * {
+  letter-spacing: var(--tracking-tight);
+}
+
+.iz-visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Фильтры и переключатели: «   – О материале». Выбранный пункт пишется с тире. */
+.iz-filters {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 15px;
+  line-height: 1.575;
+  letter-spacing: var(--tracking-tight);
+  text-transform: uppercase;
+}
+
+/* В макете у пунктов отступ в три пробела, у выбранного после отступа стоит «– ». */
+.iz-filters__option {
+  display: inline-flex;
+  align-items: baseline;
+  padding-left: 0.75em;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: inherit;
+  line-height: inherit;
+}
+
+.iz-filters__option::before {
+  content: "–\00a0";
+  display: inline-block;
+  overflow: hidden;
+  white-space: pre;
+  width: 0;
+  opacity: 0;
+  transition: width 0.25s var(--ease), opacity 0.25s var(--ease);
+}
+
+.iz-filters__option[aria-pressed="true"]::before,
+.iz-filters__option[aria-current="page"]::before,
+.iz-filters__option.is-active::before {
+  width: auto;
+  opacity: 1;
+}
+
+@media (min-width: 1024px) {
+  .iz-filters {
+    font-size: max(13px, calc(22 * var(--u)));
+  }
+}
+
+/* Телефон: фильтры — плашки в тонкой рамке, без подписи «фильтры».
+   Выбранная плашка залита чёрным. На десктопе остаётся вид из макета. */
+@media (max-width: 1023.98px) {
+  .iz-filters--chips {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .iz-filters--chips .iz-filters__label {
+    display: none;
+  }
+
+  .iz-filters--chips .iz-filters__option {
+    padding: 6px 10px 5px;
+    border: 1px solid rgba(0, 0, 0, 0.35);
+    font-size: 13px;
+    line-height: 1.2;
+    transition: background-color 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
+  }
+
+  .iz-filters--chips .iz-filters__option::before {
+    display: none;
+  }
+
+  .iz-filters--chips .iz-filters__option[aria-pressed="true"] {
+    border-color: var(--ink);
+    background: var(--ink);
+    color: var(--paper);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

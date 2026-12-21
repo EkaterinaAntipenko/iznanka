@@ -1,0 +1,48 @@
+<header class="iz-header" data-controller="menu">
+  <nav class="iz-header__nav" aria-label="Основные разделы">
+    <%= nav_link "Статьи", articles_path, section: :articles %>
+    <%= nav_link "Бренды", brands_path, section: :brands %>
+    <%= link_to root_path, class: "iz-header__logo", aria: { label: "Изнанка — на главную" } do %>
+      <%= render "layouts/logo" %>
+    <% end %>
+    <%= nav_link "Аутфиты", outfits_path, section: :outfits %>
+    <%= nav_link "Калибровка", calibration_path, section: :calibration %>
+  </nav>
+
+  <%# Телефон: разделы спрятаны в бургер. Меню — модальное окно с текстурой подложки лого,
+      как всплывающие окна в макете. На десктопе кнопки нет %>
+  <button type="button" class="iz-burger" aria-label="Открыть меню" aria-haspopup="dialog"
+          aria-controls="site-menu" aria-expanded="false"
+          data-menu-target="button" data-action="menu#open">
+    <span class="iz-burger__line"></span>
+    <span class="iz-burger__line"></span>
+  </button>
+
+  <dialog class="iz-menu" id="site-menu" aria-label="Меню" data-menu-target="dialog"
+          style="--menu-texture: url('<%= image_path("brand/texture.webp") %>')"
+          data-action="click->menu#backdrop close->menu#closed">
+    <div class="iz-menu__top">
+      <%= link_to root_path, class: "iz-menu__logo", aria: { label: "Изнанка — на главную" } do %>
+        <%= render "layouts/logo" %>
+      <% end %>
+      <button type="button" class="iz-menu__close" aria-label="Закрыть меню" data-action="menu#close">
+        <span class="iz-burger__line"></span>
+        <span class="iz-burger__line"></span>
+      </button>
+    </div>
+
+    <nav class="iz-menu__main" aria-label="Разделы">
+      <%= nav_link "Статьи", articles_path, section: :articles, klass: "iz-menu__link" %>
+      <%= nav_link "Бренды", brands_path, section: :brands, klass: "iz-menu__link" %>
+      <%= nav_link "Аутфиты", outfits_path, section: :outfits, klass: "iz-menu__link" %>
+      <%= nav_link "Калибровка", calibration_path, section: :calibration, klass: "iz-menu__link" %>
+    </nav>
+
+    <nav class="iz-menu__extra" aria-label="О проекте">
+      <%= link_to "О медиа", about_path %>
+      <%= link_to "Предложить бренд", suggest_path %>
+      <%= link_to "Связаться с редакцией", contacts_path %>
+      <%= link_to "Стайлгайд", styleguide_path %>
+    </nav>
+  </dialog>
+</header>

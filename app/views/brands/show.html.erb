@@ -1,0 +1,44 @@
+<% content_for :title, "#{@brand.name} — вещи" %>
+
+<section class="iz-catalog" data-controller="filter">
+  <h1 class="iz-visually-hidden">Вещи бренда <%= @brand.name %></h1>
+
+  <aside class="iz-catalog__aside">
+    <p class="iz-catalog__title">Знакомство с&nbsp;брендами</p>
+
+    <nav class="iz-filters iz-catalog__switch" aria-label="Разделы бренда">
+      <%= link_to "Вещи", brand_path(@brand), class: "iz-filters__option", aria: { current: "page" } %>
+      <%= link_to "О бренде", about_brand_path(@brand), class: "iz-filters__option" %>
+    </nav>
+
+    <div class="iz-filters iz-filters--chips iz-catalog__filters" role="group" aria-label="Фильтры по категориям">
+      <span class="iz-filters__label">фильтры</span>
+      <% Item::CATEGORIES.each do |category, name| %>
+        <button type="button" class="iz-filters__option" aria-pressed="false"
+                data-filter-target="option" data-value="<%= category %>" data-action="filter#toggle">
+          <%= name %>
+        </button>
+      <% end %>
+    </div>
+  </aside>
+
+  <%# Сетка вещей: при наведении фото вещи меняется на фото модели в ней %>
+  <ul class="iz-catalog__grid">
+    <% @items.each do |item| %>
+      <li class="iz-catalog__item" data-filter-target="card" data-topic="<%= item.category %>">
+        <%= link_to calibration_item_path(item), class: "iz-item-card" do %>
+          <span class="iz-frame iz-item-card__photo">
+            <%= image_tag item.photo.url, alt: item.name, loading: "lazy", class: "iz-item-card__main" if item.photo.present? %>
+            <% if item.model_photo.present? %>
+              <%= image_tag item.model_photo.url, alt: "", loading: "lazy", class: "iz-item-card__model" %>
+            <% end %>
+          </span>
+          <span class="iz-item-card__name"><%= item.name %></span>
+        <% end %>
+      </li>
+    <% end %>
+    <li class="iz-catalog__empty" data-filter-target="empty"<%= " hidden" if @items.any? %>>
+      <%= @items.any? ? "В этой категории у бренда пока нет вещей" : "Вещи этого бренда скоро появятся" %>
+    </li>
+  </ul>
+</section>

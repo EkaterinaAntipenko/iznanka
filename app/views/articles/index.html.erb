@@ -1,0 +1,23 @@
+<% content_for :title, "Статьи" %>
+
+<section class="iz-feed iz-feed--page" data-controller="filter">
+  <h1 class="iz-visually-hidden">Статьи</h1>
+  <%= render "articles/aside" %>
+
+  <div class="iz-feed__main">
+    <%# Три выделенные статьи с номерами %>
+    <div class="iz-featured">
+      <% @featured.each do |article| %>
+        <article class="iz-featured__card" data-filter-target="card" data-topic="<%= article.topic %>">
+          <%= link_to article_path(article), class: "iz-featured__link" do %>
+            <span class="iz-featured__number"><%= format("%02d", article.featured_position) %></span>
+            <h2 class="iz-featured__title"><%= article.title %></h2>
+            <%= frame_image article.cover.url, contain: true, klass: "iz-featured__photo" %>
+          <% end %>
+        </article>
+      <% end %>
+    </div>
+
+    <%= render "articles/columns", articles: @articles.to_a, modifier: "iz-columns--page" %>
+  </div>
+</section>

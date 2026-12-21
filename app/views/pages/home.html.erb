@@ -1,0 +1,52 @@
+<% content_for :body_class, "is-home" %>
+<h1 class="iz-visually-hidden">Изнанка — медиа о малых российских брендах неформальной одежды</h1>
+
+<%# Обложка: лид, огромное «ИЗНАНКА» и три человека поверх него %>
+<section class="iz-hero" aria-label="О медиа">
+  <p class="iz-hero__lead">
+    <span>«Изнанка» — медиа о малых российских брендах неформальной одежды. Разбираем вещи</span>
+    <span>в деталях — от кроя до последнего шва — и знакомим с людьми, которые их создают. Увидел</span>
+    <span>вещь, которая зацепила? Здесь можно узнать, кто её сшил и где её найти.</span>
+  </p>
+
+  <div class="iz-hero__canvas" aria-hidden="true">
+    <p class="iz-hero__wordmark">изнанка</p>
+    <div class="iz-hero__person iz-hero__person--1"><%= image_tag "home/hero-1.webp", alt: "", fetchpriority: "high" %></div>
+    <div class="iz-hero__person iz-hero__person--2"><%= image_tag "home/hero-2.webp", alt: "", fetchpriority: "high" %></div>
+    <div class="iz-hero__person iz-hero__person--3"><%= image_tag "home/hero-3.webp", alt: "", fetchpriority: "high" %></div>
+    <div class="iz-hero__strip"></div>
+  </div>
+
+  <%= link_to "узнай больше", articles_path, class: "iz-hero__button" %>
+</section>
+
+<%# Бренды: ряд сам едет влево и останавливается при наведении, карточка растёт и наезжает на «БРЕНДЫ» %>
+<section class="iz-home-brands" aria-labelledby="home-brands-title">
+  <h2 class="iz-home-brands__title" id="home-brands-title">бренды</h2>
+
+  <div class="iz-home-brands__viewport" data-controller="marquee"
+       data-action="mouseenter->marquee#pause mouseleave->marquee#play focusin->marquee#pause focusout->marquee#play">
+    <div class="iz-home-brands__track" data-marquee-target="track">
+      <% @brands.each_with_index do |brand, index| %>
+        <%= link_to brand_path(brand), class: "iz-brand-card" do %>
+          <span class="iz-brand-card__number"><%= format("%02d", index) %>.</span>
+          <span class="iz-brand-card__name">
+            <%= brand.name %>
+            <span class="iz-brand-card__category">[<%= brand.category %>]</span>
+          </span>
+          <%= frame_image brand.cover.url, alt: brand.name, klass: "iz-brand-card__photo" %>
+        <% end %>
+      <% end %>
+    </div>
+  </div>
+</section>
+
+<%# Статьи: фильтры слева, три колонки с асинхронным скроллом %>
+<section class="iz-feed iz-feed--home" data-controller="filter">
+  <%= render "articles/aside" %>
+
+  <div class="iz-feed__main">
+    <%= link_to "Все материалы →", articles_path, class: "iz-feed__all" %>
+    <%= render "articles/columns", articles: @articles.to_a, modifier: "iz-columns--home" %>
+  </div>
+</section>

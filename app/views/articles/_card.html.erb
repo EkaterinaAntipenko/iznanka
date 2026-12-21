@@ -1,0 +1,14 @@
+<%# Карточка статьи: кликабельна целиком — название, фото, подзаголовок %>
+<article class="iz-article-card" data-filter-target="card" data-topic="<%= article.topic %>" data-index="<%= index %>" style="order: <%= index %>">
+  <%= link_to article_path(article), class: "iz-article-card__link" do %>
+    <h3 class="iz-article-card__title"><%= article.title %></h3>
+    <%= frame_image article.cover.url, klass: "iz-article-card__photo" %>
+    <% if article.subtitle.present? %>
+      <p class="iz-article-card__subtitle"><%= article.subtitle %></p>
+    <% end %>
+    <p class="iz-article-card__meta">
+      <span><%= article.label %></span>
+      <time datetime="<%= article.published_on.iso8601 %>"><%= article_short_date(article) %></time>
+    </p>
+  <% end %>
+</article>

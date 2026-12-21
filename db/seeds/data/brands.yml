@@ -1,0 +1,1886 @@
+# 28 брендов и их вещи — таблица «Изнанка — база Vitrine.xlsx» (проверено на Vitrine 21.12.2026).
+# Пути к фото — от db/seeds/images; фото уменьшены под сайт, фото вещей для сетки
+# вписаны в белый холст 301:220. Порядок брендов — как на странице «Одежда бренда» в макете.
+---
+- name: OTRADA
+  slug: otrada
+  position: 1
+  category: одежда и аксессуары
+  city: Москва, Россия
+  founder: Иван
+  aesthetic: Деконструкция, артвеар
+  website_url:
+  telegram_url: https://t.me/OTRADATG
+  vitrine_url: https://vitrine.market/brand/OTRADA
+  address:
+  logo: vitrine/otrada/otrada__logo_square.webp
+  sections:
+  - title: О бренде
+    body: Московская марка Ивана, где необычные конструкции становятся поводом для целых перформансов.
+    in_toc: false
+    image: vitrine/otrada/otrada__2236/extra_1e1145e396.webp
+    caption: Лонгслив 48
+  - title: История
+    body: Проект существует с 2018 года. По информации справочника, на который ведёт карточка Vitrine, Иван совмещает роли основателя и дизайнера.
+  - title: Философия
+    body: OTRADA работает с провокацией и переосмыслением привычных предметов одежды.
+    image: vitrine/otrada/otrada__2236/model.webp
+    caption: Лонгслив 48
+  - title: Крой и материалы
+    body: В пиджаке 33 галстуки превращены в детали конструкции. Лонгслив 48 собран из новых предметов нижнего белья.
+  - title: Производство и цена
+    body: Обе выбранные модели можно заказать по индивидуальным меркам. На Vitrine выбранные для «Изнанки» изделия стоят от 19 800 ₽ до 38 500 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: |-
+      [Telegram](https://t.me/OTRADATG)
+      [Витрина](https://vitrine.market/brand/OTRADA)
+  items:
+  - vitrine_id: 2224
+    name: Пиджак 33
+    slug: pidzhak-33
+    category: clothing
+    position: 1
+    details: Пиджак собирают из 50 галстуков. Материал преимущественно состоит из плотного шёлка, а изделие шьют по индивидуальным меркам.
+    material: В основном шёлк высокой плотности
+    print: Акриловая водостойкая краска
+    pattern: Обтягивающий фасон
+    gender: Унисекс
+    color: Черный
+    story: Первый образец датирован 20 марта 2023 года.
+    shop_url: https://vitrine.market/item/2224
+    photo: vitrine/otrada/otrada__2224/grid-card.webp
+    model_photo: vitrine/otrada/otrada__2224/model.webp
+    photos:
+    - vitrine/otrada/otrada__2224/otrada__2224__1.webp
+    - vitrine/otrada/otrada__2224/otrada__2224__2.webp
+    - vitrine/otrada/otrada__2224/otrada__2224__3.webp
+  - vitrine_id: 2236
+    name: Лонгслив 48
+    slug: longsliv-48
+    category: clothing
+    position: 2
+    details: Лонгслив собран из 26 новых предметов нижнего белья. Ластовицы служат манжетами, а эластичная лента образует горловину.
+    material: 95% Хлопок, 5% Эластан
+    print: Акриловая водостойкая краска
+    pattern: Свободный
+    gender: Унисекс
+    color: Белый
+    story: Первый образец появился 6 июня 2024 года. Замысел возник в рамках перформанса; на спине специально оставлена неровная машинная строчка.
+    shop_url: https://vitrine.market/item/2236
+    photo: vitrine/otrada/otrada__2236/grid-card.webp
+    model_photo: vitrine/otrada/otrada__2236/model.webp
+    photos:
+    - vitrine/otrada/otrada__2236/otrada__2236__1.webp
+    - vitrine/otrada/otrada__2236/otrada__2236__2.webp
+    - vitrine/otrada/otrada__2236/otrada__2236__3.webp
+    - vitrine/otrada/otrada__2236/extra_1e1145e396.webp
+- name: КОВЕРКОТ Not Found
+  slug: koverkot-not-found
+  position: 2
+  category: одежда
+  city: Казань, Россия
+  founder: Анна Степанова
+  aesthetic: Азиатский стритвир
+  website_url: https://koverkot-nf.com
+  telegram_url: https://t.me/KOVERKOTnf
+  vitrine_url: https://vitrine.market/brand/%D0%9A%D0%9E%D0%92%D0%95%D0%A0%D0%9A%D0%9E%D0%A2%20Not%20Found
+  address:
+  logo: vitrine/koverkot/koverkot__logo.webp
+  sections:
+  - title: О бренде
+    body: Казанская марка с широкими силуэтами и преимущественно тёмной палитрой.
+    in_toc: false
+    image: vitrine/koverkot/koverkot__2103/koverkot__2103__3.webp
+    caption: zip-худи /mezu//
+  - title: История
+    body: Связанная с Vitrine карточка истории называет основательницей Анну Степанову.
+  - title: Философия
+    body: В центре подхода марки — индивидуальность через силуэт и детали одежды.
+    image: vitrine/koverkot/koverkot__2104/koverkot__2104__3.webp
+    caption: Брюки /jiangshi// 90 см
+  - title: Крой и материалы
+    body: В линейках /mezu// и /jiangshi// используются свободные пропорции и плетёные петли. Худи выполнено из футера с хлопком, брюки — из хлопковой смеси.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят 5 000 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: |-
+      [Официальный сайт](https://koverkot-nf.com)
+      [Telegram](https://t.me/KOVERKOTnf)
+      [Витрина](https://vitrine.market/brand/%D0%9A%D0%9E%D0%92%D0%95%D0%A0%D0%9A%D0%9E%D0%A2%20Not%20Found)
+  items:
+  - vitrine_id: 2103
+    name: zip-худи /mezu//
+    slug: zip-hudi-mezu
+    category: clothing
+    position: 1
+    details: Укороченное худи свободного кроя с широкими рукавами и воротником-стойкой. Спереди предусмотрены рабочие плетёные петли в азиатском стиле.
+    material: 'Футер 3-нитка петля, Состав: 85% хлопок, 15%ПЭ'
+    print: Нет
+    pattern: Оверсайз
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/2103
+    photo: vitrine/koverkot/koverkot__2103/grid-card.webp
+    model_photo: vitrine/koverkot/koverkot__2103/model.webp
+    photos:
+    - vitrine/koverkot/koverkot__2103/koverkot__2103__1.webp
+    - vitrine/koverkot/koverkot__2103/koverkot__2103__2.webp
+    - vitrine/koverkot/koverkot__2103/koverkot__2103__3.webp
+  - vitrine_id: 2104
+    name: Брюки /jiangshi// 90 см
+    slug: bryuki-jiangshi-90-sm
+    category: clothing
+    position: 2
+    details: Брюки широкого кроя из смеси хлопка с полиэстером. Встречные складки украшены плетёными петлями спереди и сзади.
+    material: Состав хлопок 70% ПЭ 30%
+    print: Без принта
+    pattern: Оверсайз
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/2104
+    photo: vitrine/koverkot/koverkot__2104/grid-card.webp
+    model_photo: vitrine/koverkot/koverkot__2104/model.webp
+    photos:
+    - vitrine/koverkot/koverkot__2104/koverkot__2104__1.webp
+    - vitrine/koverkot/koverkot__2104/koverkot__2104__2.webp
+    - vitrine/koverkot/koverkot__2104/koverkot__2104__3.webp
+- name: disparo
+  slug: disparo
+  position: 3
+  category: одежда и аксессуары
+  city: Санкт-Петербург, Россия
+  founder:
+  aesthetic: Стритвир
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/disparo
+  address:
+  logo: vitrine/disparo/disparo__logo.webp
+  sections:
+  - title: О бренде
+    body: В каталоге disparo соседствуют повседневная одежда и вместительные сумки.
+    in_toc: false
+    image: vitrine/disparo/disparo__6291/model.webp
+    caption: LEATHER BAG “fxck102”
+  - title: Крой и материалы
+    body: Для двух выбранных аксессуаров заявлена экокожа. У рюкзака предусмотрено отделение под ноутбук.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят от 2 590 ₽ до 2 990 ₽.
+    toc_title: Производство
+    image: vitrine/disparo/disparo__6291/disparo__6291__2.webp
+    caption: LEATHER BAG “fxck102”
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/disparo)"
+  items:
+  - vitrine_id: 6291
+    name: LEATHER BAG “fxck102”
+    slug: leather-bag-fxck102
+    category: accessories
+    position: 1
+    details: Сумка размером 30 × 21 × 10 см с текстильной подкладкой. В карточке указан материал экокожа и ремешок длиной 130 см.
+    material: Экокожа 100%
+    print:
+    pattern:
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/6291
+    photo: vitrine/disparo/disparo__6291/grid-card.webp
+    model_photo: vitrine/disparo/disparo__6291/model.webp
+    photos:
+    - vitrine/disparo/disparo__6291/disparo__6291__1.webp
+    - vitrine/disparo/disparo__6291/disparo__6291__2.webp
+    - vitrine/disparo/disparo__6291/disparo__6291__3.webp
+  - vitrine_id: 3482
+    name: LEATHER BACKPACK METALLIC
+    slug: leather-backpack-metallic
+    category: accessories
+    position: 2
+    details: Рюкзак объёмом 22 л с двумя боковыми карманами и внутренним отделением. Внутри есть отсек для ноутбука или книг.
+    material: Экокожа
+    print: нет
+    pattern: нет
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/3482
+    photo: vitrine/disparo/disparo__3482/grid-card.webp
+    model_photo: vitrine/disparo/disparo__3482/model.webp
+    photos:
+    - vitrine/disparo/disparo__3482/disparo__3482__1.webp
+    - vitrine/disparo/disparo__3482/disparo__3482__2.webp
+    - vitrine/disparo/disparo__3482/disparo__3482__3.webp
+- name: Fusion
+  slug: fusion
+  position: 4
+  category: одежда
+  city: Минск, Беларусь
+  founder:
+  aesthetic: Деконструкция
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/Fusion
+  address:
+  logo: vitrine/fusion/fusion__logo_square.webp
+  sections:
+  - title: О бренде
+    body: Минская марка, работающая с дизайнерской одеждой, собранной из отдельных фрагментов ткани.
+    in_toc: false
+    image: vitrine/fusion/fusion__10668/fusion__10668__2.webp
+    caption: JEANS “SCRAP”
+  - title: Философия
+    body: Марка обозначает свой формат как вещи 1/1.
+    image: vitrine/fusion/fusion__7360/model.webp
+    caption: DECONSTRUCTED SHORTS
+  - title: Крой и материалы
+    body: В каталоге есть деним из хлопка, шорты с необработанными декоративными строчками и брюки из разноцветных фрагментов.
+  - title: Производство и цена
+    body: Шорты DECONSTRUCTED SHORTS представлены в одном экземпляре. На Vitrine выбранные для «Изнанки» изделия стоят от 7 150 ₽ до 12 900 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/Fusion)"
+  items:
+  - vitrine_id: 10668
+    name: JEANS “SCRAP”
+    slug: jeans-scrap
+    category: clothing
+    position: 1
+    details: Джинсы объединяют детали светлой и тёмной ткани, а оттенок дополнен обработкой с осветлением. На спине расположен двойной карман с участками дистресса.
+    material: 100% cotton
+    print: 'No'
+    pattern: Bootcut
+    gender: Для парней
+    color: Коричневый
+    story:
+    shop_url: https://vitrine.market/item/10668
+    photo: vitrine/fusion/fusion__10668/grid-card.webp
+    model_photo:
+    photos:
+    - vitrine/fusion/fusion__10668/fusion__10668__1.webp
+    - vitrine/fusion/fusion__10668/fusion__10668__2.webp
+    - vitrine/fusion/fusion__10668/fusion__10668__3.webp
+  - vitrine_id: 7360
+    name: DECONSTRUCTED SHORTS
+    slug: deconstructed-shorts
+    category: clothing
+    position: 2
+    details: Шорты из плотного хлопкового денима с декоративными строчками, рассчитанными на постепенное появление свободных нитей. Модель представлена в размере L.
+    material: 100% cotton
+    print: 'No'
+    pattern: Baggy
+    gender: Унисекс
+    color: Черный
+    story: Изделие существует в единственном экземпляре.
+    shop_url: https://vitrine.market/item/7360
+    photo: vitrine/fusion/fusion__7360/grid-card.webp
+    model_photo: vitrine/fusion/fusion__7360/model.webp
+    photos:
+    - vitrine/fusion/fusion__7360/fusion__7360__1.webp
+    - vitrine/fusion/fusion__7360/fusion__7360__2.webp
+    - vitrine/fusion/fusion__7360/fusion__7360__3.webp
+- name: DESTROY
+  slug: destroy
+  position: 5
+  category: одежда и аксессуары
+  city: Москва, Россия
+  founder:
+  aesthetic: Гранж, артвеар
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/DESTROY
+  address:
+  logo: vitrine/destroy/destroy__logo.webp
+  sections:
+  - title: О бренде
+    body: DESTROY работает с авторской графикой и сюжетами, которые могут выглядеть тревожно или иронично.
+    in_toc: false
+  - title: Философия
+    body: Марка объясняет свою практику интересом к оригинальным рисункам и экспериментам с одеждой.
+  - title: Крой и материалы
+    body: У лонгслива Virus свободный силуэт и контрастный рисунок. На вязаных перчатках графику и красные разводы наносят вручную.
+  - title: Производство и цена
+    body: Ручное нанесение рисунка предусмотрено в описании перчаток. На Vitrine выбранные для «Изнанки» изделия стоят от 1 666 ₽ до 2 777 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/DESTROY)"
+  items:
+  - vitrine_id: 2940
+    name: Лонгслив Virus
+    slug: longsliv-virus
+    category: clothing
+    position: 1
+    details: Лонгслив свободной посадки с рисунком на светлой основе. Графика имитирует распространение вируса; на груди размещён крест.
+    material: Хлопок
+    print: акрил
+    pattern: Умеренный Оверсайз
+    gender: Унисекс
+    color: Серый
+    story:
+    shop_url: https://vitrine.market/item/2940
+    photo: vitrine/destroy/destroy__2940/grid-card.webp
+    model_photo: vitrine/destroy/destroy__2940/model.webp
+    photos:
+    - vitrine/destroy/destroy__2940/destroy__2940__1.webp
+    - vitrine/destroy/destroy__2940/destroy__2940__2.webp
+    - vitrine/destroy/destroy__2940/destroy__2940__3.webp
+  - vitrine_id: 3131
+    name: Перчатки Анархист
+    slug: perchatki-anarhist
+    category: accessories
+    position: 2
+    details: Вязаные перчатки из полиэстера с красными разводами и знаком анархии. Рисунок наносят вручную, поэтому его расположение может различаться.
+    material: Полиэстер
+    print: Акрил
+    pattern: Базовый
+    gender: Унисекс
+    color: Белый
+    story:
+    shop_url: https://vitrine.market/item/3131
+    photo: vitrine/destroy/destroy__3131/grid-card.webp
+    model_photo: vitrine/destroy/destroy__3131/model.webp
+    photos:
+    - vitrine/destroy/destroy__3131/destroy__3131__1.webp
+    - vitrine/destroy/destroy__3131/destroy__3131__2.webp
+    - vitrine/destroy/destroy__3131/destroy__3131__3.webp
+- name: THE DAMB
+  slug: the-damb
+  position: 6
+  category: одежда
+  city: Сыктывкар, Россия
+  founder:
+  aesthetic: Дарк, кастом
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/THE%20DAMB
+  address:
+  logo: vitrine/the_damb/the_damb__logo.webp
+  sections:
+  - title: О бренде
+    body: Марка из Сыктывкара предлагает одежду ручной работы, от брюк до курток.
+    in_toc: false
+    image: vitrine/the_damb/the_damb__2805/the_damb__2805__2.webp
+    caption: "'emptiness leather' jacket"
+  - title: Философия
+    body: Ориентируется на индивидуальные заказы и авторские вещи.
+    image: vitrine/the_damb/the_damb__2805/the_damb__2805__3.webp
+    caption: "'emptiness leather' jacket"
+  - title: Крой и материалы
+    body: В каталоге есть широкие хлопковые брюки и куртка из материала с полиуретановым покрытием.
+  - title: Производство и цена
+    body: Марка указывает возможность изготовления одежды под заказ. На Vitrine выбранные для «Изнанки» изделия стоят от 5 500 ₽ до 6 500 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/THE%20DAMB)"
+  items:
+  - vitrine_id: 7828
+    name: "'the past is gray and black' trousers ♰"
+    slug: the-past-is-gray-and-black-trousers
+    category: clothing
+    position: 1
+    details: Серые хлопковые брюки свободного кроя. Марка указывает ручное изготовление модели.
+    material: Хлопок
+    print: Ручной
+    pattern: Оверсайз
+    gender: Унисекс
+    color: Серый
+    story:
+    shop_url: https://vitrine.market/item/7828
+    photo: vitrine/the_damb/the_damb__7828/grid-card.webp
+    model_photo: vitrine/the_damb/the_damb__7828/model.webp
+    photos:
+    - vitrine/the_damb/the_damb__7828/the_damb__7828__1.webp
+    - vitrine/the_damb/the_damb__7828/the_damb__7828__2.webp
+    - vitrine/the_damb/the_damb__7828/the_damb__7828__3.webp
+  - vitrine_id: 2805
+    name: "'emptiness leather' jacket"
+    slug: emptiness-leather-jacket
+    category: clothing
+    position: 2
+    details: Чёрная куртка из материала с полиуретановым покрытием. Для неё заявлены укороченные пропорции и объёмный крой.
+    material: полиуретан ткань 95 полиэстер, 7 хлопок, 2’5 вискоза
+    print: ручной
+    pattern: кроп/оверсайз
+    gender: Унисекс
+    color: Черный
+    story: Изготовлена вручную, согласно карточке.
+    shop_url: https://vitrine.market/item/2805
+    photo: vitrine/the_damb/the_damb__2805/grid-card.webp
+    model_photo:
+    photos:
+    - vitrine/the_damb/the_damb__2805/the_damb__2805__1.webp
+    - vitrine/the_damb/the_damb__2805/the_damb__2805__2.webp
+    - vitrine/the_damb/the_damb__2805/the_damb__2805__3.webp
+- name: деталь.
+  slug: detal
+  position: 7
+  category: одежда
+  city: Челябинск, Россия
+  founder:
+  aesthetic: Апсайкл
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D1%8C.
+  address:
+  logo: vitrine/detal/detal__logo_square.webp
+  sections:
+  - title: О бренде
+    body: Челябинский проект, который на Vitrine позиционирует себя как апсайкл-марку с доступным ассортиментом.
+    in_toc: false
+  - title: Крой и материалы
+    body: В подборку вошли хлопковое поло и спортивные брюки из серии Kiss. Для рисунка используется акрил по текстилю.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят от 3 190 ₽ до 3 790 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D1%8C.)"
+  items:
+  - vitrine_id: 8047
+    name: Поло «Kiss»
+    slug: polo-kiss
+    category: clothing
+    position: 1
+    details: Поло обычной посадки из стопроцентного хлопка. Изображение выполнено акриловой краской для ткани.
+    material: Хлопок
+    print: Акрил
+    pattern: Регуляр фит
+    gender: Унисекс
+    color: Белый
+    story:
+    shop_url: https://vitrine.market/item/8047
+    photo: vitrine/detal/detal__8047/grid-card.webp
+    model_photo:
+    photos:
+    - vitrine/detal/detal__8047/detal__8047__1.webp
+    - vitrine/detal/detal__8047/detal__8047__2.webp
+    - vitrine/detal/detal__8047/detal__8047__3.webp
+  - vitrine_id: 8045
+    name: Спортивные штаны «Kiss»
+    slug: sportivnye-shtany-kiss
+    category: clothing
+    position: 2
+    details: Хлопковые спортивные брюки свободной посадки. Для графики используется специальная акриловая краска по текстилю.
+    material: Хлопок
+    print: Акрил
+    pattern: Бегги
+    gender: Унисекс
+    color: Серый
+    story:
+    shop_url: https://vitrine.market/item/8045
+    photo: vitrine/detal/detal__8045/grid-card.webp
+    model_photo:
+    photos:
+    - vitrine/detal/detal__8045/detal__8045__1.webp
+    - vitrine/detal/detal__8045/detal__8045__2.webp
+    - vitrine/detal/detal__8045/detal__8045__3.webp
+- name: hatred888
+  slug: hatred888
+  position: 8
+  category: одежда
+  city: Курск, Россия
+  founder:
+  aesthetic: Графический стритвир
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/hatred888
+  address:
+  logo: vitrine/hatred888/hatred888__logo.webp
+  sections:
+  - title: О бренде
+    body: В ассортименте hatred888 заметное место занимают джерси с крупной графикой.
+    in_toc: false
+  - title: Крой и материалы
+    body: Обе выбранные модели сделаны из фактурного сетчатого полотна с сублимационной печатью и свободным кроем.
+  - title: Производство и цена
+    body: Марка описывает обе модели как ограниченные выпуски. На Vitrine выбранные для «Изнанки» изделия стоят 4 000 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/hatred888)"
+  items:
+  - vitrine_id: 3104
+    name: White monster jersey
+    slug: white-monster-jersey
+    category: clothing
+    position: 1
+    details: Джерси свободного кроя из полотна типа ложной сетки. Изображения нанесены сублимационным способом.
+    material: Ложная сетка
+    print: Сублимация
+    pattern: Оверсайз
+    gender: Унисекс
+    color: Черный
+    story: Указана как лимитированная модель.
+    shop_url: https://vitrine.market/item/3104
+    photo: vitrine/hatred888/hatred888__3104/grid-card.webp
+    model_photo: vitrine/hatred888/hatred888__3104/model.webp
+    photos:
+    - vitrine/hatred888/hatred888__3104/hatred888__3104__1.webp
+    - vitrine/hatred888/hatred888__3104/hatred888__3104__2.webp
+    - vitrine/hatred888/hatred888__3104/hatred888__3104__3.webp
+  - vitrine_id: 6300
+    name: Джерси редбул
+    slug: dzhersi-redbul
+    category: clothing
+    position: 2
+    details: Свободное джерси на основе ложной сетки. Графика выполнена сублимационной печатью.
+    material: ложная сетка
+    print: сублимация
+    pattern: оверсайз
+    gender: Унисекс
+    color: Белый
+    story: Указана как лимитированная модель.
+    shop_url: https://vitrine.market/item/6300
+    photo: vitrine/hatred888/hatred888__6300/grid-card.webp
+    model_photo: vitrine/hatred888/hatred888__6300/model.webp
+    photos:
+    - vitrine/hatred888/hatred888__6300/hatred888__6300__1.webp
+    - vitrine/hatred888/hatred888__6300/hatred888__6300__2.webp
+    - vitrine/hatred888/hatred888__6300/hatred888__6300__3.webp
+- name: запах гари
+  slug: zapah-gari
+  position: 9
+  category: одежда и аксессуары
+  city: Москва, Россия
+  founder:
+  aesthetic: Метамодерн, готика
+  website_url: https://запахгари.рф
+  telegram_url: https://t.me/zapahgari
+  vitrine_url: https://vitrine.market/brand/%D0%B7%D0%B0%D0%BF%D0%B0%D1%85%20%D0%B3%D0%B0%D1%80%D0%B8
+  address:
+  logo: vitrine/zapah_gari/zapah_gari__logo.webp
+  sections:
+  - title: О бренде
+    body: У марки встречаются предметы с мрачной символикой и отсылками к постсоветской культуре.
+    in_toc: false
+    image: vitrine/zapah_gari/zapah_gari__10402/model.webp
+    caption: Футболка "Застолье"
+  - title: Философия
+    body: Описание марки связывает её образы с абсурдом, личным переживанием и переосмыслением сакрального.
+    image: vitrine/zapah_gari/zapah_gari__10402/zapah_gari__10402__3.webp
+    caption: Футболка "Застолье"
+  - title: Крой и материалы
+    body: Подвеска «Тело» напечатана из фотополимера и доработана вручную. Футболка «Застолье» выполнена из хлопка с печатным рисунком.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят от 1 600 ₽ до 3 200 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: |-
+      [Официальный сайт](https://запахгари.рф)
+      [Telegram](https://t.me/zapahgari)
+      [Витрина](https://vitrine.market/brand/%D0%B7%D0%B0%D0%BF%D0%B0%D1%85%20%D0%B3%D0%B0%D1%80%D0%B8)
+  items:
+  - vitrine_id: 2585
+    name: Тело charm
+    slug: telo-charm
+    category: jewelry
+    position: 1
+    details: Чарм напечатан из фотополимера и доработан вручную. На его обороте расположен знак бренда.
+    material: Фотополимер
+    print:
+    pattern:
+    gender: Унисекс
+    color: Белый
+    story:
+    shop_url: https://vitrine.market/item/2585
+    photo: vitrine/zapah_gari/zapah_gari__2585/grid-card.webp
+    model_photo: vitrine/zapah_gari/zapah_gari__2585/model.webp
+    photos:
+    - vitrine/zapah_gari/zapah_gari__2585/zapah_gari__2585__1.webp
+    - vitrine/zapah_gari/zapah_gari__2585/zapah_gari__2585__2.webp
+    - vitrine/zapah_gari/zapah_gari__2585/zapah_gari__2585__3.webp
+  - vitrine_id: 10402
+    name: Футболка "Застолье"
+    slug: futbolka-zastole
+    category: clothing
+    position: 2
+    details: Хлопковая футболка обычной посадки с печатью методом сублимации. На вещи используется фирменная бирка «всегдарядом».
+    material: хлопок 100%
+    print: Сублимация
+    pattern: Регуляр
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/10402
+    photo: vitrine/zapah_gari/zapah_gari__10402/grid-card.webp
+    model_photo: vitrine/zapah_gari/zapah_gari__10402/model.webp
+    photos:
+    - vitrine/zapah_gari/zapah_gari__10402/zapah_gari__10402__1.webp
+    - vitrine/zapah_gari/zapah_gari__10402/zapah_gari__10402__2.webp
+    - vitrine/zapah_gari/zapah_gari__10402/zapah_gari__10402__3.webp
+- name: MUOTTI
+  slug: muotti
+  position: 10
+  category: одежда и аксессуары
+  city: Коломна, Россия
+  founder:
+  aesthetic: Архив, деконструкция
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/MUOTTI
+  address:
+  logo: vitrine/muotti/muotti__logo_square.webp
+  sections:
+  - title: О бренде
+    body: Проект из Коломны исследует износ архивного текстиля. Следы прежней жизни материала видны в конструкции сумок.
+    in_toc: false
+    image: vitrine/muotti/muotti__5825/muotti__5825__3.webp
+    caption: M-BAGS 02.7
+  - title: Философия
+    body: Марка подчёркивает, что работает с подлинными следами старения ткани.
+    image: vitrine/muotti/muotti__5824/model.webp
+    caption: M-BAGS 02.2
+  - title: Крой и материалы
+    body: В сумках серии M-BAGS применены хлопок, открытые швы, выраженная пигментация и изношенные края.
+  - title: Производство и цена
+    body: В описаниях допускается различие оттенков, а размеры могут немного варьироваться. На Vitrine выбранные для «Изнанки» изделия стоят от 3 499 ₽ до 3 999 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/MUOTTI)"
+  items:
+  - vitrine_id: 5824
+    name: M-BAGS 02.2
+    slug: m-bags-02-2
+    category: accessories
+    position: 1
+    details: Сумка из архивного хлопка с наружными швами и заметным износом ткани. Размеры около 30 × 45 см, вмещает формат A4.
+    material: хлопок
+    print:
+    pattern:
+    gender: Унисекс
+    color: Черный
+    story: Марка связывает естественные дефекты материала с его происхождением.
+    shop_url: https://vitrine.market/item/5824
+    photo: vitrine/muotti/muotti__5824/grid-card.webp
+    model_photo: vitrine/muotti/muotti__5824/model.webp
+    photos:
+    - vitrine/muotti/muotti__5824/muotti__5824__1.webp
+    - vitrine/muotti/muotti__5824/muotti__5824__2.webp
+    - vitrine/muotti/muotti__5824/muotti__5824__3.webp
+  - vitrine_id: 5825
+    name: M-BAGS 02.7
+    slug: m-bags-02-7
+    category: accessories
+    position: 2
+    details: Сумка из чёрного архивного хлопкового текстиля с открытыми швами и карабинами. Форма рассчитана на формат A4 и совместимые модули.
+    material: хлопок
+    print:
+    pattern:
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/5825
+    photo: vitrine/muotti/muotti__5825/grid-card.webp
+    model_photo: vitrine/muotti/muotti__5825/model.webp
+    photos:
+    - vitrine/muotti/muotti__5825/muotti__5825__1.webp
+    - vitrine/muotti/muotti__5825/muotti__5825__2.webp
+    - vitrine/muotti/muotti__5825/muotti__5825__3.webp
+- name: die young
+  slug: die-young
+  position: 11
+  category: одежда и аксессуары
+  city: Пермь, Россия
+  founder:
+  aesthetic: Дарк, авангард
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/die%20young
+  address:
+  logo: vitrine/die_young/die_young__logo.webp
+  sections:
+  - title: О бренде
+    body: Пермская марка выпускает вещи с нестандартными формами и нарочито странными деталями.
+    in_toc: false
+  - title: Философия
+    body: В опубликованной истории проекта акцент сделан на свободе пробовать новое и необычной, почти инопланетной внешности.
+  - title: Крой и материалы
+    body: Длинные перчатки изготовлены из бифлекса, а сумка TRUSIKI BAG — из футера с цепочкой.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят от 4 444 ₽ до 7 777 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/die%20young)"
+  items:
+  - vitrine_id: 1074
+    name: KOGTI GLOVES
+    slug: kogti-gloves
+    category: accessories
+    position: 1
+    details: Перчатки длиной до локтя из эластичного бифлекса. Это аксессуар в каталоге die young.
+    material: Бифлекс
+    print:
+    pattern:
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/1074
+    photo: vitrine/die_young/die_young__1074/grid-card.webp
+    model_photo:
+    photos:
+    - vitrine/die_young/die_young__1074/die_young__1074__1.webp
+    - vitrine/die_young/die_young__1074/die_young__1074__2.webp
+    - vitrine/die_young/die_young__1074/die_young__1074__3.webp
+  - vitrine_id: 468
+    name: TRUSIKI BAG
+    slug: trusiki-bag
+    category: accessories
+    position: 2
+    details: Сумка из футера размером примерно 30 × 20 × 5 см. Для ношения предусмотрена цепочка длиной 120 см.
+    material: Футер
+    print: Нет
+    pattern: Авторские
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/468
+    photo: vitrine/die_young/die_young__468/grid-card.webp
+    model_photo:
+    photos:
+    - vitrine/die_young/die_young__468/die_young__468__1.webp
+    - vitrine/die_young/die_young__468/die_young__468__2.webp
+    - vitrine/die_young/die_young__468/die_young__468__3.webp
+- name: 27plusMarch
+  slug: 27plusmarch
+  position: 12
+  category: одежда и аксессуары
+  city: Тверь, Россия
+  founder:
+  aesthetic: Утилитарный авангард
+  website_url: https://27plusmarch.ru
+  telegram_url: https://t.me/MarchPlus27
+  vitrine_url: https://vitrine.market/brand/27plusMarch
+  address:
+  logo: vitrine/27plusmarch/27plusmarch__logo.webp
+  sections:
+  - title: О бренде
+    body: Тверской проект с вниманием к конструкции верхней одежды.
+    in_toc: false
+    image: vitrine/27plusmarch/27plusmarch__6902/27plusmarch__6902__3.webp
+    caption: КАК У ХЕДИ СЛИМАНА
+  - title: История
+    body: По описанию Vitrine, бренд начал работу в 2023 году.
+  - title: Крой и материалы
+    body: Бомбер TURTLE-NECK CANVAS JACKET изготовлен из вощёного хлопкового канваса. Отстёгивающийся капюшон меняет форму воротника.
+    image: vitrine/27plusmarch/27plusmarch__6902/model.webp
+    caption: КАК У ХЕДИ СЛИМАНА
+  - title: Производство и цена
+    body: В профиле марки указан ориентир отправки 2–4 недели. На Vitrine выбранные для «Изнанки» изделия стоят от 1 111 ₽ до 19 000 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: |-
+      [Официальный сайт](https://27plusmarch.ru)
+      [Telegram](https://t.me/MarchPlus27)
+      [Витрина](https://vitrine.market/brand/27plusMarch)
+  items:
+  - vitrine_id: 6900
+    name: TURTLE-NECK CANVAS JACKET
+    slug: turtle-neck-canvas-jacket
+    category: clothing
+    position: 1
+    details: Бомбер из вощёного хлопкового канваса с карманами из драпа и металлической молнией SBS. Съёмный капюшон позволяет менять форму воротника.
+    material: канвас 100% хлопок
+    print: нет
+    pattern: уникальные
+    gender: Унисекс
+    color: Красный
+    story: Автор описывает изделие как весеннюю модель.
+    shop_url: https://vitrine.market/item/6900
+    photo: vitrine/27plusmarch/27plusmarch__6900/grid-card.webp
+    model_photo: vitrine/27plusmarch/27plusmarch__6900/model.webp
+    photos:
+    - vitrine/27plusmarch/27plusmarch__6900/27plusmarch__6900__1.webp
+    - vitrine/27plusmarch/27plusmarch__6900/27plusmarch__6900__2.webp
+    - vitrine/27plusmarch/27plusmarch__6900/27plusmarch__6900__3.webp
+  - vitrine_id: 6902
+    name: КАК У ХЕДИ СЛИМАНА
+    slug: kak-u-hedi-slimana
+    category: accessories
+    position: 2
+    details: Шарф из сжатого муслина. В описании марки специально отмечено, что материал линяет.
+    material: сжатй муслин
+    print: нет
+    pattern: уникальные
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/6902
+    photo: vitrine/27plusmarch/27plusmarch__6902/grid-card.webp
+    model_photo: vitrine/27plusmarch/27plusmarch__6902/model.webp
+    photos:
+    - vitrine/27plusmarch/27plusmarch__6902/27plusmarch__6902__1.webp
+    - vitrine/27plusmarch/27plusmarch__6902/27plusmarch__6902__2.webp
+    - vitrine/27plusmarch/27plusmarch__6902/27plusmarch__6902__3.webp
+- name: РАСПЯТЬЕ
+  slug: raspyatie
+  position: 13
+  category: одежда и украшения
+  city: Казань, Россия
+  founder:
+  aesthetic: Милитари, дарк
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/%D0%A0%D0%90%D0%A1%D0%9F%D0%AF%D0%A2%D0%AC%D0%95
+  address:
+  logo: vitrine/raspyatie/raspyatie__logo_square.webp
+  sections:
+  - title: О бренде
+    body: РАСПЯТЬЕ сочетает уличную одежду с военной образностью и металлическими аксессуарами.
+    in_toc: false
+    image: vitrine/raspyatie/raspyatie__6839/model.webp
+    caption: Кроп худи РЕКВИЕМ
+  - title: Крой и материалы
+    body: В подборке — хлопковое укороченное худи с потёртостями и металлический браслет.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят от 1 290 ₽ до 5 499 ₽.
+    toc_title: Производство
+    image: vitrine/raspyatie/raspyatie__6839/raspyatie__6839__3.webp
+    caption: Кроп худи РЕКВИЕМ
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/%D0%A0%D0%90%D0%A1%D0%9F%D0%AF%D0%A2%D0%AC%D0%95)"
+  items:
+  - vitrine_id: 7840
+    name: Браслет CHAINSAW
+    slug: braslet-chainsaw
+    category: jewelry
+    position: 1
+    details: Металлический браслет CHAINSAW. Длина его основной части составляет 17,3 см.
+    material: Металл
+    print: "-"
+    pattern: "-"
+    gender: Унисекс
+    color: Серый
+    story:
+    shop_url: https://vitrine.market/item/7840
+    photo: vitrine/raspyatie/raspyatie__7840/grid-card.webp
+    model_photo: vitrine/raspyatie/raspyatie__7840/model.webp
+    photos:
+    - vitrine/raspyatie/raspyatie__7840/raspyatie__7840__1.webp
+    - vitrine/raspyatie/raspyatie__7840/raspyatie__7840__2.webp
+    - vitrine/raspyatie/raspyatie__7840/raspyatie__7840__3.webp
+  - vitrine_id: 6839
+    name: Кроп худи РЕКВИЕМ
+    slug: krop-hudi-rekviem
+    category: clothing
+    position: 2
+    details: Укороченное хлопковое худи с широкими рукавами и удлинёнными манжетами. На поверхности ткани присутствует дистресс.
+    material: Хлопок
+    print: DTF
+    pattern: Кроп Фит
+    gender: Унисекс
+    color: Серый
+    story:
+    shop_url: https://vitrine.market/item/6839
+    photo: vitrine/raspyatie/raspyatie__6839/grid-card.webp
+    model_photo: vitrine/raspyatie/raspyatie__6839/model.webp
+    photos:
+    - vitrine/raspyatie/raspyatie__6839/raspyatie__6839__1.webp
+    - vitrine/raspyatie/raspyatie__6839/raspyatie__6839__2.webp
+    - vitrine/raspyatie/raspyatie__6839/raspyatie__6839__3.webp
+- name: RICH LIFE VIBE
+  slug: rich-life-vibe
+  position: 14
+  category: украшения и аксессуары
+  city: Москва, Россия
+  founder:
+  aesthetic: Средневековая готика
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/RICH%20LIFE%20VIBE
+  address:
+  logo: vitrine/rich_life_vibe/rich_life_vibe__logo.webp
+  sections:
+  - title: О бренде
+    body: Московская марка использует средневековые ассоциации в дизайне аксессуаров.
+    in_toc: false
+    image: vitrine/rich_life_vibe/rich_life_vibe__3124/model.webp
+    caption: Кольцо GOATika SILVER RING
+  - title: Крой и материалы
+    body: Кольцо GOATika имеет форму, напоминающую доспехи. В сумке GOATika указана ткань Оксфорд.
+  - title: Производство и цена
+    body: Кольцо выполняется из серебра 925 пробы, размер необходимо сообщить при заказе. На Vitrine выбранные для «Изнанки» изделия стоят от 4 444 ₽ до 13 990 ₽.
+    toc_title: Производство
+    image: vitrine/rich_life_vibe/rich_life_vibe__3124/rich_life_vibe__3124__3.webp
+    caption: Кольцо GOATika SILVER RING
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/RICH%20LIFE%20VIBE)"
+  items:
+  - vitrine_id: 3124
+    name: Кольцо GOATika SILVER RING
+    slug: koltso-goatika-silver-ring
+    category: jewelry
+    position: 1
+    details: Кольцо из серебра 925 пробы, по форме напоминающее часть средневековых доспехов. Поверхность обработана царапинами и чернением.
+    material: Серебро 925 пробы
+    print:
+    pattern:
+    gender: Унисекс
+    color: Серый
+    story: Размер сообщается при заказе.
+    shop_url: https://vitrine.market/item/3124
+    photo: vitrine/rich_life_vibe/rich_life_vibe__3124/grid-card.webp
+    model_photo: vitrine/rich_life_vibe/rich_life_vibe__3124/model.webp
+    photos:
+    - vitrine/rich_life_vibe/rich_life_vibe__3124/rich_life_vibe__3124__1.webp
+    - vitrine/rich_life_vibe/rich_life_vibe__3124/rich_life_vibe__3124__2.webp
+    - vitrine/rich_life_vibe/rich_life_vibe__3124/rich_life_vibe__3124__3.webp
+  - vitrine_id: 857
+    name: Сумка GOATika BAG BLACK
+    slug: sumka-goatika-bag-black
+    category: accessories
+    position: 2
+    details: Чёрная сумка GOATika из ткани Оксфорд. В карточке образ вещи связывают со средневековой эстетикой.
+    material: Оксфорд
+    print:
+    pattern:
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/857
+    photo: vitrine/rich_life_vibe/rich_life_vibe__857/grid-card.webp
+    model_photo: vitrine/rich_life_vibe/rich_life_vibe__857/model.webp
+    photos:
+    - vitrine/rich_life_vibe/rich_life_vibe__857/rich_life_vibe__857__1.webp
+    - vitrine/rich_life_vibe/rich_life_vibe__857/rich_life_vibe__857__2.webp
+    - vitrine/rich_life_vibe/rich_life_vibe__857/rich_life_vibe__857__3.webp
+- name: outline
+  slug: outline
+  position: 15
+  category: одежда
+  city: Москва, Россия
+  founder:
+  aesthetic: Дистресс, стритвир
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/outline
+  address:
+  logo: vitrine/outline/outline__logo.webp
+  sections:
+  - title: О бренде
+    body: В каталоге outline встречаются вещи с вручную оформленными участками износа и свободными силуэтами.
+    in_toc: false
+    image: vitrine/outline/outline__5537/model.webp
+    caption: Джинсы Distress Monster
+  - title: Крой и материалы
+    body: Обе выбранные модели основаны на хлопке. У джинсов предусмотрен дистресс, у лонгслива — вырез со шнуровкой.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят от 1 950 ₽ до 10 999 ₽.
+    toc_title: Производство
+    image: vitrine/outline/outline__5537/outline__5537__2.webp
+    caption: Джинсы Distress Monster
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/outline)"
+  items:
+  - vitrine_id: 5537
+    name: Джинсы Distress Monster
+    slug: dzhinsy-distress-monster
+    category: clothing
+    position: 1
+    details: Широкие прямые джинсы на хлопковой основе. Участки ручного дистресса могут иметь подкладку из другого материала.
+    material: 100% хлопок
+    print: дистресс,глаза,ленты
+    pattern: прямые,широкие
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/5537
+    photo: vitrine/outline/outline__5537/grid-card.webp
+    model_photo: vitrine/outline/outline__5537/model.webp
+    photos:
+    - vitrine/outline/outline__5537/outline__5537__1.webp
+    - vitrine/outline/outline__5537/outline__5537__2.webp
+    - vitrine/outline/outline__5537/outline__5537__3.webp
+  - vitrine_id: 5547
+    name: Лонгслив distress с вырезом и шнуровкой
+    slug: longsliv-distress-s-vyrezom-i-shnurovkoy
+    category: clothing
+    position: 2
+    details: Лонгслив из хлопка плотностью 270 г/м². В конструкции предусмотрены вырез и шнуровка, а силуэт заявлен свободным.
+    material: 100% хлопок
+    print: Шнуровка
+    pattern: Оверсайз
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/5547
+    photo: vitrine/outline/outline__5547/grid-card.webp
+    model_photo: vitrine/outline/outline__5547/model.webp
+    photos:
+    - vitrine/outline/outline__5547/outline__5547__1.webp
+    - vitrine/outline/outline__5547/outline__5547__2.webp
+    - vitrine/outline/outline__5547/outline__5547__3.webp
+    - vitrine/outline/outline__5547/extra_d3150655d8.webp
+- name: OVUM
+  slug: ovum
+  position: 16
+  category: одежда и аксессуары
+  city: Москва, Россия
+  founder:
+  aesthetic: Романтичный стритвир
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/OVUM
+  address:
+  logo: vitrine/ovum/ovum__logo.webp
+  sections:
+  - title: О бренде
+    body: OVUM объединяет современную уличную одежду с культурными отсылками к прошлым десятилетиям.
+    in_toc: false
+    image: vitrine/ovum/ovum__3885/ovum__3885__1.webp
+    caption: COWBOY JEANS 01
+  - title: Философия
+    body: Название связано с овалом и идеей универсальности. Марка описывает свой стиль как романтичный унисекс.
+    image: vitrine/ovum/ovum__3885/model.webp
+    caption: COWBOY JEANS 01
+  - title: Крой и материалы
+    body: В коллекции есть цепь с искусственным жемчугом и широкие джинсы из хлопкового денима.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят от 1 590 ₽ до 8 690 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/OVUM)"
+  items:
+  - vitrine_id: 4860
+    name: HIP CHAIN 01
+    slug: hip-chain-01
+    category: accessories
+    position: 1
+    details: Металлическая цепочка для образа с вставками искусственного жемчуга. В карточке указана отсылка к моде 1990-х.
+    material: 100% Металл 100% Искусственный жемчуг
+    print:
+    pattern:
+    gender: Унисекс
+    color: Белый
+    story:
+    shop_url: https://vitrine.market/item/4860
+    photo: vitrine/ovum/ovum__4860/grid-card.webp
+    model_photo: vitrine/ovum/ovum__4860/model.webp
+    photos:
+    - vitrine/ovum/ovum__4860/ovum__4860__1.webp
+    - vitrine/ovum/ovum__4860/ovum__4860__2.webp
+    - vitrine/ovum/ovum__4860/ovum__4860__3.webp
+  - vitrine_id: 3885
+    name: COWBOY JEANS 01
+    slug: cowboy-jeans-01
+    category: clothing
+    position: 2
+    details: Широкие джинсы из плотного хлопкового денима. Ткань обработана для создания потёртостей и неоднородного оттенка.
+    material: 100% Хлопок
+    print: Грязь
+    pattern: Широкий крой
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/3885
+    photo: vitrine/ovum/ovum__3885/grid-card.webp
+    model_photo: vitrine/ovum/ovum__3885/model.webp
+    photos:
+    - vitrine/ovum/ovum__3885/ovum__3885__1.webp
+    - vitrine/ovum/ovum__3885/ovum__3885__2.webp
+    - vitrine/ovum/ovum__3885/ovum__3885__3.webp
+- name: ТИМОФЕЙ ГУЛЬФ
+  slug: timofey-gulf
+  position: 17
+  category: одежда
+  city: Москва, Россия
+  founder:
+  aesthetic: Экспериментальный минимализм
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/%D0%A2%D0%98%D0%9C%D0%9E%D0%A4%D0%95%D0%99%20%D0%93%D0%A3%D0%9B%D0%AC%D0%A4
+  address:
+  logo: vitrine/timofey_gulf/timofey_gulf__logo.webp
+  sections:
+  - title: О бренде
+    body: ТИМОФЕЙ ГУЛЬФ строит собственную визуальную систему на эксперименте с формой одежды.
+    in_toc: false
+    image: vitrine/timofey_gulf/timofey_gulf__5376/model.webp
+    caption: 2L PANTS
+  - title: Философия
+    body: По описанию бренда, в центре проекта находится выразительный личный стиль.
+    image: vitrine/timofey_gulf/timofey_gulf__5376/timofey_gulf__5376__3.webp
+    caption: 2L PANTS
+  - title: Крой и материалы
+    body: Бомбер имеет водоотталкивающую обработку и съёмный меховой капюшон. В 2L PANTS предусмотрена двухслойная конструкция.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят от 5 500 ₽ до 12 000 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/%D0%A2%D0%98%D0%9C%D0%9E%D0%A4%D0%95%D0%99%20%D0%93%D0%A3%D0%9B%D0%AC%D0%A4)"
+  items:
+  - vitrine_id: 4069
+    name: ANGELIC FUR BOMBER
+    slug: angelic-fur-bomber
+    category: clothing
+    position: 1
+    details: Объёмный укороченный бомбер с водоотталкивающей обработкой. Есть съёмный капюшон с мехом, утеплитель и скрытый карман.
+    material: Плащовая ткань с ветро-водозащитой
+    print: Вышивка
+    pattern: Оверсайз, кроп
+    gender: Унисекс
+    color: Серый
+    story:
+    shop_url: https://vitrine.market/item/4069
+    photo: vitrine/timofey_gulf/timofey_gulf__4069/grid-card.webp
+    model_photo:
+    photos:
+    - vitrine/timofey_gulf/timofey_gulf__4069/timofey_gulf__4069__1.webp
+    - vitrine/timofey_gulf/timofey_gulf__4069/timofey_gulf__4069__2.webp
+    - vitrine/timofey_gulf/timofey_gulf__4069/timofey_gulf__4069__3.webp
+  - vitrine_id: 5376
+    name: 2L PANTS
+    slug: 2l-pants
+    category: clothing
+    position: 2
+    details: Брюки оверсайз из хлопкового футера. Двухслойная конструкция соединена с принтованной тканью и участками дистресса.
+    material: Хлопок 100%
+    print: DTG
+    pattern: Оверсайз
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/5376
+    photo: vitrine/timofey_gulf/timofey_gulf__5376/grid-card.webp
+    model_photo: vitrine/timofey_gulf/timofey_gulf__5376/model.webp
+    photos:
+    - vitrine/timofey_gulf/timofey_gulf__5376/timofey_gulf__5376__1.webp
+    - vitrine/timofey_gulf/timofey_gulf__5376/timofey_gulf__5376__2.webp
+    - vitrine/timofey_gulf/timofey_gulf__5376/timofey_gulf__5376__3.webp
+- name: БЫСТРАЯ ФАЗА СНА
+  slug: bystraya-faza-sna
+  position: 18
+  category: одежда
+  city: Казань, Россия
+  founder:
+  aesthetic: Графический стритвир
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/%D0%91%D0%AB%D0%A1%D0%A2%D0%A0%D0%90%D0%AF%20%D0%A4%D0%90%D0%97%D0%90%20%D0%A1%D0%9D%D0%90
+  address:
+  logo: vitrine/bsf_sna/bsf_sna__logo_square.webp
+  sections:
+  - title: О бренде
+    body: На витрине марки БЫСТРАЯ ФАЗА СНА представлены худи, бомберы и другие предметы уличного гардероба.
+    in_toc: false
+    image: vitrine/bsf_sna/bsf_sna__8460/model.webp
+    caption: Nagiev zip hoodie
+  - title: Крой и материалы
+    body: У укороченного худи Nagiev — DTF-печать на хлопке. Бомбер «Ничего личного» сочетает нейлоновый верх, полиэстеровую подкладку и синтетический утеплитель.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят от 4 390 ₽ до 7 490 ₽.
+    toc_title: Производство
+    image: vitrine/bsf_sna/bsf_sna__8460/bsf_sna__8460__2.webp
+    caption: Nagiev zip hoodie
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/%D0%91%D0%AB%D0%A1%D0%A2%D0%A0%D0%90%D0%AF%20%D0%A4%D0%90%D0%97%D0%90%20%D0%A1%D0%9D%D0%90)"
+  items:
+  - vitrine_id: 8460
+    name: Nagiev zip hoodie
+    slug: nagiev-zip-hoodie
+    category: clothing
+    position: 1
+    details: Укороченное худи с молнией из хлопка плотностью 350 г. На ткань нанесена DTF-печать.
+    material: Хлопок
+    print: Dtf
+    pattern: Оверсайз
+    gender: Унисекс
+    color: Серый
+    story:
+    shop_url: https://vitrine.market/item/8460
+    photo: vitrine/bsf_sna/bsf_sna__8460/grid-card.webp
+    model_photo: vitrine/bsf_sna/bsf_sna__8460/model.webp
+    photos:
+    - vitrine/bsf_sna/bsf_sna__8460/bsf_sna__8460__1.webp
+    - vitrine/bsf_sna/bsf_sna__8460/bsf_sna__8460__2.webp
+    - vitrine/bsf_sna/bsf_sna__8460/bsf_sna__8460__3.webp
+  - vitrine_id: 11841
+    name: "“Ничего личного“ bomber"
+    slug: nichego-lichnogo-bomber
+    category: clothing
+    position: 2
+    details: Бомбер из плотного нейлона с эффектом состаривания, полиэстеровой подкладкой и синтетическим утеплителем. Воротник мягкий.
+    material: Экопух
+    print: Dtf
+    pattern: Оверсайз
+    gender: Унисекс
+    color: Зеленый
+    story:
+    shop_url: https://vitrine.market/item/11841
+    photo: vitrine/bsf_sna/bsf_sna__11841/grid-card.webp
+    model_photo:
+    photos:
+    - vitrine/bsf_sna/bsf_sna__11841/bsf_sna__11841__1.webp
+    - vitrine/bsf_sna/bsf_sna__11841/bsf_sna__11841__2.webp
+    - vitrine/bsf_sna/bsf_sna__11841/bsf_sna__11841__3.webp
+- name: psihia
+  slug: psihia
+  position: 19
+  category: одежда и аксессуары
+  city: Королев, Россия
+  founder:
+  aesthetic: Экспериментальный стритвир
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/psihia
+  address:
+  logo: vitrine/psihia/psihia__logo.webp
+  sections:
+  - title: О бренде
+    body: У проекта psihia небольшие изменения привычных форм становятся заметными деталями вещи.
+    in_toc: false
+    image: vitrine/psihia/psihia__6985/psihia__6985__1.webp
+    caption: Ku3k39u1
+  - title: Крой и материалы
+    body: В подборке есть кепка с индивидуальной обработкой и хлопковый лонгслив с сетчатой вставкой.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят от 363 ₽ до 3 503 ₽.
+    toc_title: Производство
+    image: vitrine/psihia/psihia__3420/psihia__3420__1.webp
+    caption: Кепка brok3n c4p
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/psihia)"
+  items:
+  - vitrine_id: 3420
+    name: Кепка brok3n c4p
+    slug: kepka-brok3n-c4p
+    category: accessories
+    position: 1
+    details: Кепка из хлопка. В описании указано, что каждый экземпляр имеет индивидуальные особенности.
+    material: хлопок
+    print:
+    pattern:
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/3420
+    photo: vitrine/psihia/psihia__3420/grid-card.webp
+    model_photo:
+    photos:
+    - vitrine/psihia/psihia__3420/psihia__3420__1.webp
+    - vitrine/psihia/psihia__3420/psihia__3420__2.webp
+    - vitrine/psihia/psihia__3420/psihia__3420__3.webp
+  - vitrine_id: 6985
+    name: Ku3k39u1
+    slug: ku3k39u1
+    category: clothing
+    position: 2
+    details: Хлопковый дизайнерский лонгслив с сетчатой вставкой. Длина слегка укорочена.
+    material: хлопок
+    print: нету
+    pattern: кроп (не сильный)
+    gender: Унисекс
+    color: Белый
+    story:
+    shop_url: https://vitrine.market/item/6985
+    photo: vitrine/psihia/psihia__6985/grid-card.webp
+    model_photo:
+    photos:
+    - vitrine/psihia/psihia__6985/psihia__6985__1.webp
+    - vitrine/psihia/psihia__6985/psihia__6985__2.webp
+    - vitrine/psihia/psihia__6985/psihia__6985__3.webp
+- name: СТРЕМЛЕНИЕ БЫТЬ
+  slug: stremlenie-byt
+  position: 20
+  category: одежда
+  city: Казань, Россия
+  founder:
+  aesthetic: Деконструкция, дарк
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/%D0%A1%D0%A2%D0%A0%D0%95%D0%9C%D0%9B%D0%95%D0%9D%D0%98%D0%95%20%D0%91%D0%AB%D0%A2%D0%AC
+  address:
+  logo: vitrine/stremlenie_byt/stremlenie_byt__logo.webp
+  sections:
+  - title: О бренде
+    body: Казанская марка с экспериментальной верхней одеждой и сложными силуэтами.
+    in_toc: false
+    image: vitrine/stremlenie_byt/stremlenie_byt__10646/model.webp
+    caption: DRKASCENSION JACKET
+  - title: Философия
+    body: Марка строит своё высказывание вокруг отказа от идеи безупречности.
+    image: vitrine/stremlenie_byt/stremlenie_byt__10646/stremlenie_byt__10646__2.webp
+    caption: DRKASCENSION JACKET
+  - title: Крой и материалы
+    body: В DRKASCENSION JACKET предусмотрены асимметричные рукава, фигурные карманы и штормовой воротник. Худи ascension rouge имеет рукава со сборками.
+  - title: Производство и цена
+    body: Худи отшивают вручную по меркам покупателя, согласно карточке. На Vitrine выбранные для «Изнанки» изделия стоят от 9 900 ₽ до 27 000 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/%D0%A1%D0%A2%D0%A0%D0%95%D0%9C%D0%9B%D0%95%D0%9D%D0%98%D0%95%20%D0%91%D0%AB%D0%A2%D0%AC)"
+  items:
+  - vitrine_id: 10646
+    name: DRKASCENSION JACKET
+    slug: drkascension-jacket
+    category: clothing
+    position: 1
+    details: Объёмная укороченная куртка с воротником, асимметричными рукавами, накладными и внутренним карманами. Есть мембрана, утеплитель с шерстью и хлопковая подкладка.
+    material: 50% хлопок, 50% полиэстер
+    print: Вышивка
+    pattern: Объемный силуэт
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/10646
+    photo: vitrine/stremlenie_byt/stremlenie_byt__10646/grid-card.webp
+    model_photo: vitrine/stremlenie_byt/stremlenie_byt__10646/model.webp
+    photos:
+    - vitrine/stremlenie_byt/stremlenie_byt__10646/stremlenie_byt__10646__1.webp
+    - vitrine/stremlenie_byt/stremlenie_byt__10646/stremlenie_byt__10646__2.webp
+    - vitrine/stremlenie_byt/stremlenie_byt__10646/stremlenie_byt__10646__3.webp
+  - vitrine_id: 2383
+    name: Худи ascension rouge
+    slug: hudi-ascension-rouge
+    category: clothing
+    position: 2
+    details: Худи свободной укороченной посадки с глубоким капюшоном, молнией и сборками на рукавах. На спине расположен кириллический принт.
+    material: Футер 3-нитка петля 540 г
+    print: Цифровая печать
+    pattern: Свободный силуэт
+    gender: Унисекс
+    color: Черный
+    story: Марка указывает ручной пошив по меркам.
+    shop_url: https://vitrine.market/item/2383
+    photo: vitrine/stremlenie_byt/stremlenie_byt__2383/grid-card.webp
+    model_photo: vitrine/stremlenie_byt/stremlenie_byt__2383/model.webp
+    photos:
+    - vitrine/stremlenie_byt/stremlenie_byt__2383/stremlenie_byt__2383__1.webp
+    - vitrine/stremlenie_byt/stremlenie_byt__2383/stremlenie_byt__2383__2.webp
+    - vitrine/stremlenie_byt/stremlenie_byt__2383/stremlenie_byt__2383__3.webp
+- name: Seji love 1083
+  slug: seji-love-1083
+  position: 21
+  category: одежда и аксессуары
+  city: Москва, Россия
+  founder:
+  aesthetic: Экспериментальный деним
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/Seji%20love%201083
+  address:
+  logo: vitrine/seji_love_1083/seji_love_1083__logo_square.webp
+  sections:
+  - title: О бренде
+    body: Проект связывает авторский дизайн с удобством повседневной одежды.
+    in_toc: false
+    image: vitrine/seji_love_1083/seji_love_1083__1532/seji_love_1083__1532__1.webp
+    caption: Сумка DESTRUCTION DES SACS
+  - title: Философия
+    body: Марка подчёркивает значение индивидуальной работы с покупателем.
+    image: vitrine/seji_love_1083/seji_love_1083__1532/seji_love_1083__1532__2.webp
+    caption: Сумка DESTRUCTION DES SACS
+  - title: Крой и материалы
+    body: В линейке есть сумки и джинсы из хлопкового денима. Для DESTRUCTION DES SACS указана плотность 350 г/м.
+  - title: Производство и цена
+    body: В описании профиля сказано, что пошивом занимается создатель бренда. На Vitrine выбранные для «Изнанки» изделия стоят от 3 700 ₽ до 8 000 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/Seji%20love%201083)"
+  items:
+  - vitrine_id: 1532
+    name: Сумка DESTRUCTION DES SACS
+    slug: sumka-destruction-des-sacs
+    category: accessories
+    position: 1
+    details: Сумка из хлопкового денима с двумя карманами и окрашенной лицевой стороной. Размеры 33 × 27 × 7 см.
+    material: Джинса 100% хлопок
+    print:
+    pattern:
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/1532
+    photo: vitrine/seji_love_1083/seji_love_1083__1532/grid-card.webp
+    model_photo:
+    photos:
+    - vitrine/seji_love_1083/seji_love_1083__1532/seji_love_1083__1532__1.webp
+    - vitrine/seji_love_1083/seji_love_1083__1532/seji_love_1083__1532__2.webp
+    - vitrine/seji_love_1083/seji_love_1083__1532/seji_love_1083__1532__3.webp
+  - vitrine_id: 2311
+    name: Джинсы Ligne de jeans
+    slug: dzhinsy-ligne-de-jeans
+    category: clothing
+    position: 2
+    details: Тёмно-синие свободные джинсы из хлопка с декоративными строчками. В комплект входит цепь на карабине.
+    material: Хлопок 100% Джинса
+    print: Нет
+    pattern: Свободный
+    gender: Унисекс
+    color: Синий
+    story:
+    shop_url: https://vitrine.market/item/2311
+    photo: vitrine/seji_love_1083/seji_love_1083__2311/grid-card.webp
+    model_photo:
+    photos:
+    - vitrine/seji_love_1083/seji_love_1083__2311/seji_love_1083__2311__1.webp
+    - vitrine/seji_love_1083/seji_love_1083__2311/seji_love_1083__2311__2.webp
+    - vitrine/seji_love_1083/seji_love_1083__2311/seji_love_1083__2311__3.webp
+- name: Sentiment
+  slug: sentiment
+  position: 22
+  category: одежда и аксессуары
+  city: Оренбург, Россия
+  founder:
+  aesthetic: Романтизм, трикотаж
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/Sentiment
+  address:
+  logo: vitrine/sentiment/sentiment__logo.webp
+  sections:
+  - title: О бренде
+    body: Sentiment работает с эмоциональными образами в одежде и трикотаже.
+    in_toc: false
+    image: vitrine/sentiment/sentiment__8239/sentiment__8239__1.webp
+    caption: hat "LANGUAGES"
+  - title: История
+    body: В профиле марки указан 2022 год как год создания.
+  - title: Философия
+    body: Автор проекта стремится обращать внимание на человеческие чувства через одежду.
+    image: vitrine/sentiment/sentiment__7897/model.webp
+    caption: sweater "BLOOMING ORCHID"
+  - title: Крой и материалы
+    body: Шапка LANGUAGES связана из смеси хлопка и акрила. Свитер BLOOMING ORCHID изготовлен из шерсти и акрила.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят от 1 700 ₽ до 5 000 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/Sentiment)"
+  items:
+  - vitrine_id: 8239
+    name: hat "LANGUAGES"
+    slug: hat-languages
+    category: accessories
+    position: 1
+    details: Шапка единого размера из смеси хлопка и акрила в равных долях. Цвет по карточке оливковый.
+    material: Хлопок/акрил
+    print:
+    pattern:
+    gender: Унисекс
+    color: Оливковый
+    story:
+    shop_url: https://vitrine.market/item/8239
+    photo: vitrine/sentiment/sentiment__8239/grid-card.webp
+    model_photo: vitrine/sentiment/sentiment__8239/model.webp
+    photos:
+    - vitrine/sentiment/sentiment__8239/sentiment__8239__1.webp
+    - vitrine/sentiment/sentiment__8239/sentiment__8239__2.webp
+  - vitrine_id: 7897
+    name: sweater "BLOOMING ORCHID"
+    slug: sweater-blooming-orchid
+    category: clothing
+    position: 2
+    details: Свитер свободной посадки из равных долей шерсти и акрила. Предусмотрены размеры S, M и L.
+    material: Шерсть/Акрил
+    print:
+    pattern: Оверсайз
+    gender: Унисекс
+    color: Бежевый
+    story: В карточке допускаются отличия готового изделия от макета.
+    shop_url: https://vitrine.market/item/7897
+    photo: vitrine/sentiment/sentiment__7897/grid-card.webp
+    model_photo: vitrine/sentiment/sentiment__7897/model.webp
+    photos:
+    - vitrine/sentiment/sentiment__7897/sentiment__7897__1.webp
+    - vitrine/sentiment/sentiment__7897/sentiment__7897__2.webp
+    - vitrine/sentiment/sentiment__7897/sentiment__7897__3.webp
+- name: ilsur
+  slug: ilsur
+  position: 23
+  category: одежда
+  city: Москва, Россия
+  founder:
+  aesthetic: Минимализм, angelcore
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/ilsur
+  address:
+  logo: vitrine/ilsur/ilsur__logo.webp
+  sections:
+  - title: О бренде
+    body: ИЛЬСУР — независимый проект, в котором графика сочетается с необычной обработкой привычных футболок.
+    in_toc: false
+  - title: Философия
+    body: В описании марка связывает одежду с личной историей автора.
+  - title: Крой и материалы
+    body: Кроп-футболка I really love you отличается необработанными краями и DTF-печатью. У модели «когда футболка» имеются металлические люверсы.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят от 1 500 ₽ до 3 333 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/ilsur)"
+  items:
+  - vitrine_id: 11752
+    name: когда футболка
+    slug: kogda-futbolka
+    category: clothing
+    position: 1
+    details: Футболка со свободными рукавами и металлическими люверсами возле горловины и плеча. На спине серый текстовый рисунок выполнен DTF-печатью.
+    material: хлопок
+    print: дтф
+    pattern: кроп
+    gender: Унисекс
+    color: Белый
+    story:
+    shop_url: https://vitrine.market/item/11752
+    photo: vitrine/ilsur/ilsur__11752/grid-card.webp
+    model_photo: vitrine/ilsur/ilsur__11752/model.webp
+    photos:
+    - vitrine/ilsur/ilsur__11752/ilsur__11752__1.webp
+    - vitrine/ilsur/ilsur__11752/ilsur__11752__2.webp
+    - vitrine/ilsur/ilsur__11752/ilsur__11752__3.webp
+  - vitrine_id: 3664
+    name: Футболка I really love you
+    slug: futbolka-i-really-love-you
+    category: clothing
+    position: 2
+    details: Укороченная футболка с широким рукавом, необработанными краями и рисунком в эстетике angelcore. Для рисунка использована DTF-печать.
+    material: Хлопок
+    print: Дтф
+    pattern: "Укороченная длина (примерно на 10–15 см короче классической футболки) \t•\tПлечо спущенное (на 4–6 см ниже естественной линии плеча) \t•\tРукав широкий, средней длины — до локтя \t•\tГорловина круглая, с притачным воротником из рибаны 1×1 \t•\tНиз и рукава без обработки (необработанные края с лёгким скручиванием ткани)"
+    gender: Унисекс
+    color: Белый
+    story:
+    shop_url: https://vitrine.market/item/3664
+    photo: vitrine/ilsur/ilsur__3664/grid-card.webp
+    model_photo: vitrine/ilsur/ilsur__3664/model.webp
+    photos:
+    - vitrine/ilsur/ilsur__3664/ilsur__3664__1.webp
+    - vitrine/ilsur/ilsur__3664/ilsur__3664__2.webp
+    - vitrine/ilsur/ilsur__3664/ilsur__3664__3.webp
+    - vitrine/ilsur/ilsur__3664/extra_d1db8cf180.webp
+- name: LEGASHION
+  slug: legashion
+  position: 24
+  category: одежда
+  city: Воронеж, Россия
+  founder:
+  aesthetic: Повседневный стритвир
+  website_url:
+  telegram_url: https://t.me/LEGASHION
+  vitrine_url: https://vitrine.market/brand/LEGASHION
+  address:
+  logo: vitrine/legashion/legashion__logo_square.webp
+  sections:
+  - title: О бренде
+    body: Воронежская марка выпускает вещи с акцентом на повседневную носку и широкий крой.
+    in_toc: false
+    image: vitrine/legashion/legashion__1905/legashion__1905__1.webp
+    caption: Шорты denim LEGASHION
+  - title: Философия
+    body: В описании заявлена цель делать одежду доступной и пригодной для длительного использования.
+    image: vitrine/legashion/legashion__1905/model.webp
+    caption: Шорты denim LEGASHION
+  - title: Крой и материалы
+    body: В шортах используется хлопковый деним с потёртостями. Материал футболки Eminem — хлопок.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят от 1 800 ₽ до 1 890 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: |-
+      [Telegram](https://t.me/LEGASHION)
+      [Витрина](https://vitrine.market/brand/LEGASHION)
+  items:
+  - vitrine_id: 1905
+    name: Шорты denim LEGASHION
+    slug: shorty-denim-legashion
+    category: clothing
+    position: 1
+    details: Широкие шорты из хлопкового денима болотного оттенка. Поверхность имеет эффект стирки и декоративные повреждения.
+    material: хлопок,деним
+    print: "-"
+    pattern: oversize
+    gender: Унисекс
+    color: Зеленый
+    story:
+    shop_url: https://vitrine.market/item/1905
+    photo: vitrine/legashion/legashion__1905/grid-card.webp
+    model_photo: vitrine/legashion/legashion__1905/model.webp
+    photos:
+    - vitrine/legashion/legashion__1905/legashion__1905__1.webp
+    - vitrine/legashion/legashion__1905/legashion__1905__2.webp
+    - vitrine/legashion/legashion__1905/legashion__1905__3.webp
+  - vitrine_id: 6333
+    name: Футболка Eminem
+    slug: futbolka-eminem
+    category: clothing
+    position: 2
+    details: Футболка из стопроцентного хлопка плотностью 210 г/м². В карточке указан укороченный свободный крой.
+    material: Состав-100%хлопок  Плотность_ 210гр/м²
+    print: dtf
+    pattern: кроп оверсайз
+    gender: Унисекс
+    color: Белый
+    story:
+    shop_url: https://vitrine.market/item/6333
+    photo: vitrine/legashion/legashion__6333/grid-card.webp
+    model_photo: vitrine/legashion/legashion__6333/model.webp
+    photos:
+    - vitrine/legashion/legashion__6333/legashion__6333__1.webp
+    - vitrine/legashion/legashion__6333/legashion__6333__2.webp
+    - vitrine/legashion/legashion__6333/legashion__6333__3.webp
+- name: KRITIKA
+  slug: kritika
+  position: 25
+  category: одежда
+  city: Москва, Россия
+  founder:
+  aesthetic: Деконструкция, скейт
+  website_url: https://kritika.store
+  telegram_url: https://t.me/krItlka
+  vitrine_url: https://vitrine.market/brand/KRITIKA
+  address:
+  logo: vitrine/kritika/kritika__logo.webp
+  sections:
+  - title: О бренде
+    body: Московская марка переосмысляет элементы базового стритвира через фактуру и крой.
+    in_toc: false
+    image: vitrine/kritika/kritika__7709/kritika__7709__2.webp
+    caption: Шорты BLACK DENIM SHORTS
+  - title: История
+    body: По карточке Vitrine, проект появился в 2019 году. Изначально он обращался к рэп-культуре и позже изменил визуальный подход.
+  - title: Философия
+    body: Марка работает с авангардной, скейтерской и альтернативной эстетикой.
+    image: vitrine/kritika/kritika__7709/model.webp
+    caption: Шорты BLACK DENIM SHORTS
+  - title: Крой и материалы
+    body: Зип-худи STRIPES обработано вручную методом acid wash. Шорты BLACK DENIM SHORTS из хлопкового денима имеют свободный силуэт.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят от 3 990 ₽ до 9 990 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: |-
+      [Официальный сайт](https://kritika.store)
+      [Telegram](https://t.me/krItlka)
+      [Витрина](https://vitrine.market/brand/KRITIKA)
+  items:
+  - vitrine_id: 7712
+    name: Зип-худи KRITIKA STRIPES
+    slug: zip-hudi-kritika-stripes
+    category: clothing
+    position: 1
+    details: Зип-худи из плотного хлопкового футера со свободной посадкой и металлической молнией. Поверхность вручную обработана методом acid wash.
+    material: 100% хлопок/футер
+    print: Вышивка
+    pattern: Оверсайз
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/7712
+    photo: vitrine/kritika/kritika__7712/grid-card.webp
+    model_photo: vitrine/kritika/kritika__7712/model.webp
+    photos:
+    - vitrine/kritika/kritika__7712/kritika__7712__1.webp
+    - vitrine/kritika/kritika__7712/kritika__7712__2.webp
+    - vitrine/kritika/kritika__7712/kritika__7712__3.webp
+  - vitrine_id: 7709
+    name: Шорты BLACK DENIM SHORTS
+    slug: shorty-black-denim-shorts
+    category: clothing
+    position: 2
+    details: Шорты из стопроцентного хлопкового денима с поясом на резинке. Есть по два кармана спереди и сзади.
+    material: 100% хлопок
+    print:
+    pattern: Оверсайз
+    gender: Унисекс
+    color: Черный
+    story: Модель относится к выпуску KRITIKA SUMMER 26.
+    shop_url: https://vitrine.market/item/7709
+    photo: vitrine/kritika/kritika__7709/grid-card.webp
+    model_photo: vitrine/kritika/kritika__7709/model.webp
+    photos:
+    - vitrine/kritika/kritika__7709/kritika__7709__1.webp
+    - vitrine/kritika/kritika__7709/kritika__7709__2.webp
+    - vitrine/kritika/kritika__7709/kritika__7709__3.webp
+- name: ВОСЕМЬ ЛУН
+  slug: vosem-lun
+  position: 26
+  category: одежда и аксессуары
+  city: Минск, Беларусь
+  founder:
+  aesthetic: Деконструкция, романтизм
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/%D0%92%D0%9E%D0%A1%D0%95%D0%9C%D0%AC%20%D0%9B%D0%A3%D0%9D
+  address:
+  logo: vitrine/vosem_lun/vosem_lun__logo_square.webp
+  sections:
+  - title: О бренде
+    body: Минская марка выпускает серийные вещи и отдельные экземпляры, проводит собственные съёмки и показы.
+    in_toc: false
+  - title: Крой и материалы
+    body: Футболка VAMPIRE CLUB MEMBER украшена принтом и потёртостями. Шарф-капюшон Memórie сочетает муслин и вязаные карманы.
+  - title: Производство и цена
+    body: В описании марки указаны как единичные, так и серийные изделия. На Vitrine выбранные для «Изнанки» изделия стоят от 2 200 ₽ до 3 333 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/%D0%92%D0%9E%D0%A1%D0%95%D0%9C%D0%AC%20%D0%9B%D0%A3%D0%9D)"
+  items:
+  - vitrine_id: 5078
+    name: VAMPIRE CLUB MEMBER t-shirt
+    slug: vampire-club-member-t-shirt
+    category: clothing
+    position: 1
+    details: Хлопковая футболка свободной посадки с принтом формата A3 и дистрессом. Мотив связан с Pretty Vampires Club.
+    material: Хлопок 100%
+    print: Дтф
+    pattern: Оверсайз
+    gender: Унисекс
+    color: Белый
+    story:
+    shop_url: https://vitrine.market/item/5078
+    photo: vitrine/vosem_lun/vosem_lun__5078/grid-card.webp
+    model_photo:
+    photos:
+    - vitrine/vosem_lun/vosem_lun__5078/vosem_lun__5078__1.webp
+    - vitrine/vosem_lun/vosem_lun__5078/vosem_lun__5078__2.webp
+    - vitrine/vosem_lun/vosem_lun__5078/vosem_lun__5078__3.webp
+  - vitrine_id: 7887
+    name: Memórie hooded scarf ( шарф-капюшон)
+    slug: mem-rie-hooded-scarf-sharf-kapyushon
+    category: accessories
+    position: 2
+    details: Шарф-капюшон из клетчатого муслина с хлопковой подкладкой. Три вязаных патча выполняют роль карманов.
+    material: Муслин/хлопок/вязанный текстиль
+    print: Дтф
+    pattern:
+    gender: Унисекс
+    color: Черный
+    story: По описанию марки вещь придумана для многослойных образов. Предусмотрено около шести способов носки.
+    shop_url: https://vitrine.market/item/7887
+    photo: vitrine/vosem_lun/vosem_lun__7887/grid-card.webp
+    model_photo: vitrine/vosem_lun/vosem_lun__7887/model.webp
+    photos:
+    - vitrine/vosem_lun/vosem_lun__7887/vosem_lun__7887__1.webp
+    - vitrine/vosem_lun/vosem_lun__7887/vosem_lun__7887__2.webp
+    - vitrine/vosem_lun/vosem_lun__7887/vosem_lun__7887__3.webp
+- name: Despot Wear
+  slug: despot-wear
+  position: 27
+  category: одежда
+  city: Нижнекамск, Россия
+  founder:
+  aesthetic: Графический стритвир
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/Despot%20Wear
+  address:
+  logo: vitrine/despot_wear/despot_wear__logo.webp
+  sections:
+  - title: О бренде
+    body: Despot Wear делает свободные вещи с выразительными принтами для повседневного гардероба.
+    in_toc: false
+    image: vitrine/despot_wear/despot_wear__9737/model.webp
+    caption: Худи Sweden
+  - title: Философия
+    body: В основе марки — интерес к тому, как одежда помогает формировать собственный стиль.
+    image: vitrine/despot_wear/despot_wear__9737/despot_wear__9737__3.webp
+    caption: Худи Sweden
+  - title: Крой и материалы
+    body: В худи Sweden и костюме DW используется хлопок. Костюм сочетает укороченную толстовку и брюки с низкой посадкой.
+  - title: Производство и цена
+    body: На Vitrine выбранные для «Изнанки» изделия стоят от 3 500 ₽ до 7 990 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/Despot%20Wear)"
+  items:
+  - vitrine_id: 9737
+    name: Худи Sweden
+    slug: hudi-sweden
+    category: clothing
+    position: 1
+    details: Худи базовой посадки из стопроцентного хлопка. В карточке указана плотность 340 г и размер M на модели ростом 180 см.
+    material: хлопок
+    print: dtf
+    pattern: базовая посадка
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/9737
+    photo: vitrine/despot_wear/despot_wear__9737/grid-card.webp
+    model_photo: vitrine/despot_wear/despot_wear__9737/model.webp
+    photos:
+    - vitrine/despot_wear/despot_wear__9737/despot_wear__9737__1.webp
+    - vitrine/despot_wear/despot_wear__9737/despot_wear__9737__2.webp
+    - vitrine/despot_wear/despot_wear__9737/despot_wear__9737__3.webp
+  - vitrine_id: 10752
+    name: Костюм DW
+    slug: kostyum-dw
+    category: clothing
+    position: 2
+    details: Комплект из хлопковой ткани плотностью 340 г. Верх укорочен, брюки рассчитаны на низкую посадку.
+    material: хлопок
+    print: dtf
+    pattern: товар из хлопка нанесение качественная DTF печать
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/10752
+    photo: vitrine/despot_wear/despot_wear__10752/grid-card.webp
+    model_photo: vitrine/despot_wear/despot_wear__10752/model.webp
+    photos:
+    - vitrine/despot_wear/despot_wear__10752/despot_wear__10752__1.webp
+    - vitrine/despot_wear/despot_wear__10752/despot_wear__10752__2.webp
+    - vitrine/despot_wear/despot_wear__10752/despot_wear__10752__3.webp
+- name: Baby Bat
+  slug: baby-bat
+  position: 28
+  category: аксессуары
+  city: Карачев, Россия
+  founder:
+  aesthetic: Готика, кожа
+  website_url:
+  telegram_url:
+  vitrine_url: https://vitrine.market/brand/Baby%20Bat
+  address:
+  logo: vitrine/baby_bat/baby_bat__logo_square.webp
+  sections:
+  - title: О бренде
+    body: В каталоге Baby Bat представлены аксессуары из кожи с металлическими деталями и готическими мотивами.
+    in_toc: false
+  - title: Крой и материалы
+    body: Кошелёк из кожи шевро украшен металлической летучей мышью. Двойной ремень состоит из двух частей.
+  - title: Производство и цена
+    body: Двойной ремень указан как изделие ручной работы. На Vitrine выбранные для «Изнанки» изделия стоят от 3 990 ₽ до 4 990 ₽.
+    toc_title: Производство
+  - title: Где найти
+    body: "[Витрина](https://vitrine.market/brand/Baby%20Bat)"
+  items:
+  - vitrine_id: 9295
+    name: Wallet Shevro black
+    slug: wallet-shevro-black
+    category: accessories
+    position: 1
+    details: Трёхстворчатый чёрный кошелёк из кожи шевро с металлическим знаком летучей мыши. В отделке карманов использованы фигурные окантовки.
+    material: Кожа, Нити, Металл
+    print:
+    pattern:
+    gender: Унисекс
+    color: Черный
+    story:
+    shop_url: https://vitrine.market/item/9295
+    photo: vitrine/baby_bat/baby_bat__9295/grid-card.webp
+    model_photo:
+    photos:
+    - vitrine/baby_bat/baby_bat__9295/baby_bat__9295__1.webp
+    - vitrine/baby_bat/baby_bat__9295/baby_bat__9295__2.webp
+    - vitrine/baby_bat/baby_bat__9295/baby_bat__9295__3.webp
+  - vitrine_id: 5415
+    name: belt double
+    slug: belt-double
+    category: accessories
+    position: 2
+    details: Двойной ремень из натуральной кожи состоит из двух частей с пряжками и металлическими наконечниками. Пряжка выполнена из цинкового сплава.
+    material: кожа, металл
+    print:
+    pattern:
+    gender: Унисекс
+    color: Черный
+    story: Изготовлен вручную, согласно карточке.
+    shop_url: https://vitrine.market/item/5415
+    photo: vitrine/baby_bat/baby_bat__5415/grid-card.webp
+    model_photo:
+    photos:
+    - vitrine/baby_bat/baby_bat__5415/baby_bat__5415__1.webp
+    - vitrine/baby_bat/baby_bat__5415/baby_bat__5415__2.webp
+    - vitrine/baby_bat/baby_bat__5415/baby_bat__5415__3.webp

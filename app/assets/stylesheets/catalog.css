@@ -1,0 +1,162 @@
+/* «Одежда бренда»: слева заголовок, переключатель «Вещи | О бренде» и фильтры, справа сетка вещей.
+   Телефон: панель сверху, сетка в две колонки. */
+
+.iz-catalog {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px var(--gutter) 0;
+}
+
+.iz-catalog__aside {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.iz-catalog__title {
+  max-width: 7em;
+  font-size: 34px;
+  line-height: 0.904;
+}
+
+.iz-catalog__switch {
+  flex-direction: row;
+  flex-wrap: wrap;
+  column-gap: 14px;
+}
+
+.iz-catalog__switch .iz-filters__option {
+  padding-left: 0;
+}
+
+.iz-catalog__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 10px;
+}
+
+.iz-catalog__item[hidden] {
+  display: none;
+}
+
+.iz-catalog__empty {
+  grid-column: 1 / -1;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.iz-catalog__empty[hidden] {
+  display: none;
+}
+
+/* ---------- Карточка вещи ---------- */
+
+.iz-item-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.iz-item-card__photo {
+  aspect-ratio: 301 / 220;
+}
+
+/* фото модели лежит поверх и проявляется при наведении */
+.iz-item-card__model {
+  opacity: 0;
+  transition: opacity 0.4s var(--ease);
+}
+
+@media (hover: hover) {
+  .iz-item-card:hover .iz-item-card__model {
+    opacity: 1;
+  }
+}
+
+.iz-item-card:focus-visible .iz-item-card__model {
+  opacity: 1;
+}
+
+.iz-item-card__name {
+  font-size: 15px;
+  line-height: 1.115;
+  letter-spacing: normal;
+}
+
+@media (min-width: 768px) {
+  .iz-catalog__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .iz-catalog {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 0;
+    padding: calc(48.77 * var(--u)) calc(12 * var(--u)) 0;
+  }
+
+  .iz-catalog__aside {
+    position: sticky;
+    top: calc(var(--header-height) + 40 * var(--u));
+    flex: 0 0 calc(335 * var(--u));
+    gap: 0;
+  }
+
+  .iz-catalog__title {
+    max-width: none;
+    width: calc(335 * var(--u));
+    min-height: calc(104 * var(--u));
+    font-size: calc(51.07 * var(--u));
+  }
+
+  .iz-catalog__switch,
+  .iz-catalog__filters {
+    flex-direction: column;
+  }
+
+  .iz-catalog__switch {
+    margin-top: calc(20 * var(--u));
+    padding-bottom: calc(20 * var(--u));
+  }
+
+  .iz-catalog__filters {
+    padding-bottom: calc(20 * var(--u));
+  }
+
+  .iz-catalog__filters .iz-filters__option,
+  .iz-catalog__switch .iz-filters__option {
+    padding-left: 0.75em;
+  }
+
+  /* «О бренде» в макете стоит без отступа — так переключатель отличается от фильтров */
+  .iz-catalog__switch .iz-filters__option:not([aria-current]) {
+    padding-left: 0;
+  }
+
+  .iz-catalog__grid {
+    grid-template-columns: repeat(4, calc(301 * var(--u)));
+    gap: calc(24 * var(--u));
+    margin-left: calc(199 * var(--u));
+  }
+
+  .iz-catalog__empty {
+    font-size: max(13px, calc(22 * var(--u)));
+  }
+
+  .iz-item-card {
+    gap: calc(12 * var(--u));
+  }
+
+  .iz-item-card__photo {
+    aspect-ratio: auto;
+    height: calc(220 * var(--u));
+  }
+
+  .iz-item-card__name {
+    font-size: max(13px, calc(26 * var(--u)));
+    line-height: calc(29 * var(--u));
+  }
+}

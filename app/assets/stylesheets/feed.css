@@ -1,0 +1,291 @@
+/* Лента статей: на главной и на странице «Статьи».
+   Слева панель с заголовком и фильтрами (липкая до конца блока), справа три колонки. */
+
+.iz-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin-top: 64px;
+  padding: 0 var(--gutter);
+}
+
+.iz-feed--page {
+  margin-top: 24px;
+}
+
+.iz-feed-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.iz-feed-aside__title {
+  max-width: 10em;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 0.904;
+}
+
+.iz-feed__main {
+  display: flex;
+  flex-direction: column;
+}
+
+.iz-feed__all {
+  order: 2;
+  align-self: flex-start;
+  margin-top: 36px;
+  font-family: var(--font-inter);
+  font-size: 30px;
+  line-height: 0.904;
+  letter-spacing: var(--tracking-tight);
+  white-space: nowrap;
+}
+
+@media (hover: hover) {
+  .iz-feed__all:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 0.04em;
+    text-underline-offset: 0.12em;
+  }
+}
+
+/* ---------- Колонки ---------- */
+
+.iz-columns {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* на телефоне колонки растворяются: карточки идут одной лентой по порядку (style="order") */
+.iz-columns__column {
+  display: contents;
+}
+
+.iz-columns__empty {
+  order: 999;
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-tight);
+}
+
+/* ---------- Карточка статьи ---------- */
+
+.iz-article-card[hidden],
+.iz-featured__card[hidden] {
+  display: none;
+}
+
+.iz-article-card__link {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.iz-article-card__title {
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 0.889;
+}
+
+.iz-article-card__photo {
+  aspect-ratio: 427 / 312;
+}
+
+.iz-article-card__subtitle {
+  font-size: 18px;
+  line-height: 1.115;
+}
+
+.iz-article-card__meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 12px;
+  line-height: 1.0625;
+  white-space: nowrap;
+}
+
+/* ---------- Выделенные статьи (страница «Статьи») ---------- */
+
+.iz-featured {
+  display: flex;
+  gap: 12px;
+  margin: 0 calc(var(--gutter) * -1) 40px;
+  padding: 0 var(--gutter);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--gutter);
+  scrollbar-width: none;
+}
+
+.iz-featured::-webkit-scrollbar {
+  display: none;
+}
+
+.iz-featured__card {
+  flex: 0 0 78%;
+  scroll-snap-align: start;
+}
+
+.iz-featured__link {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+}
+
+.iz-featured__number {
+  font-size: 16px;
+  line-height: 1.318;
+}
+
+.iz-featured__title {
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.iz-featured__photo {
+  margin-top: auto;
+  aspect-ratio: 427 / 312;
+}
+
+/* ---------- Десктоп ---------- */
+
+@media (min-width: 1024px) {
+  .iz-feed {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 0;
+    padding: 0 calc(12 * var(--u));
+  }
+
+  .iz-feed--home {
+    margin-top: calc(120 * var(--u));
+  }
+
+  .iz-feed--page {
+    margin-top: calc(20.77 * var(--u));
+    padding-left: calc(14 * var(--u));
+  }
+
+  .iz-feed-aside {
+    flex: 0 0 calc(335 * var(--u));
+    position: sticky;
+    top: calc(var(--header-height) + 40 * var(--u));
+    gap: calc(20 * var(--u));
+  }
+
+  .iz-feed-aside__title {
+    max-width: none;
+    min-height: calc(184 * var(--u));
+    font-size: calc(51.07 * var(--u));
+  }
+
+  .iz-feed-aside .iz-filters {
+    flex-direction: column;
+  }
+
+  .iz-feed-aside .iz-filters__option {
+    padding-left: 0.75em;
+  }
+
+  .iz-feed__main {
+    margin-left: calc(210 * var(--u));
+    width: calc(1335 * var(--u));
+  }
+
+  .iz-feed--page .iz-feed__main {
+    margin-left: calc(182 * var(--u));
+    width: calc(1370 * var(--u));
+  }
+
+  .iz-feed__all {
+    order: 0;
+    align-self: flex-end;
+    width: calc(406 * var(--u));
+    margin: 0 0 calc(122 * var(--u));
+    font-size: calc(51.07 * var(--u));
+  }
+
+  .iz-columns {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: calc(24 * var(--u));
+    /* запас снизу под асинхронный скролл средней колонки */
+    padding-bottom: calc(120 * var(--u));
+  }
+
+  .iz-columns__column {
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 calc(427 * var(--u));
+    gap: calc(60 * var(--u));
+    will-change: transform;
+  }
+
+  .iz-columns--home .iz-columns__column:nth-child(2) {
+    padding-top: calc(260 * var(--u));
+  }
+
+  .iz-columns--page .iz-columns__column:nth-child(2) {
+    padding-top: calc(125 * var(--u));
+  }
+
+  .iz-columns__empty {
+    position: absolute;
+    font-size: max(13px, calc(22 * var(--u)));
+  }
+
+  .iz-article-card__link {
+    gap: calc(12 * var(--u));
+  }
+
+  .iz-article-card__title {
+    font-size: max(18px, calc(36 * var(--u)));
+  }
+
+  .iz-article-card__photo {
+    aspect-ratio: auto;
+    height: calc(312 * var(--u));
+  }
+
+  .iz-article-card__subtitle {
+    font-size: max(14px, calc(26 * var(--u)));
+  }
+
+  .iz-article-card__meta {
+    font-size: max(11px, calc(16 * var(--u)));
+  }
+
+  .iz-featured {
+    gap: calc(24 * var(--u));
+    margin: 0 0 calc(41 * var(--u));
+    padding: 0;
+    overflow: visible;
+  }
+
+  .iz-featured__card {
+    flex: 0 0 calc(427 * var(--u));
+  }
+
+  .iz-featured__link {
+    gap: calc(12 * var(--u));
+  }
+
+  .iz-featured__number {
+    font-size: max(13px, calc(22 * var(--u)));
+  }
+
+  .iz-featured__title {
+    font-size: max(18px, calc(36 * var(--u)));
+  }
+
+  .iz-featured__photo {
+    aspect-ratio: auto;
+    height: calc(312 * var(--u));
+  }
+}

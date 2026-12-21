@@ -1,0 +1,297 @@
+/* Длинный текст с оглавлением: статья и «О бренде».
+   Десктоп: слева заголовок и оглавление (липкие до конца блока), справа текст 875 и фото 427.
+   Телефон: заголовок, под ним липкая строка оглавления, фото — сразу под своим разделом. */
+
+.iz-longread {
+  display: flex;
+  flex-direction: column;
+  padding: 24px var(--gutter) 0;
+}
+
+/* на телефоне оглавление должно липнуть ко всей статье, а не к шапке */
+.iz-longread__aside {
+  display: contents;
+}
+
+.iz-longread__title {
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 0.904;
+}
+
+/* название бренда в макете набрано капслоком */
+.iz-longread--brand .iz-longread__title {
+  text-transform: uppercase;
+}
+
+.iz-longread__place {
+  display: flex;
+  flex-direction: column;
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+/* ---------- Оглавление ---------- */
+
+.iz-toc {
+  position: sticky;
+  top: var(--header-height);
+  z-index: 5;
+  flex-direction: row;
+  gap: 18px;
+  margin: 20px calc(var(--gutter) * -1) 0;
+  padding: 10px var(--gutter);
+  overflow-x: auto;
+  background: var(--paper);
+  white-space: nowrap;
+  scrollbar-width: none;
+}
+
+.iz-toc::-webkit-scrollbar {
+  display: none;
+}
+
+.iz-toc .iz-filters__option {
+  flex: none;
+  padding-left: 0;
+}
+
+/* ---------- Текст ---------- */
+
+.iz-longread__body {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.iz-longread__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin-bottom: 32px;
+  font-size: 13px;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.iz-longread__section + .iz-longread__section {
+  margin-top: 28px;
+}
+
+.iz-longread__text {
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+/* на телефоне текст чуть свободнее, чтобы легче читался */
+.iz-longread__text,
+.iz-longread__text * {
+  letter-spacing: -0.04em;
+}
+
+.iz-longread__text p + p {
+  margin-top: 1.25em;
+}
+
+.iz-longread__text a {
+  text-decoration: underline;
+  text-decoration-thickness: max(1px, 0.06em);
+  text-underline-offset: 0.12em;
+}
+
+/* Заголовок раздела: по клику в оглавлении плавно заливается чёрным и через секунду возвращается */
+.iz-longread__heading {
+  width: fit-content;
+  margin-left: -0.15em;
+  padding: 0 0.15em;
+  font-size: inherit;
+  font-weight: 700;
+  line-height: inherit;
+  transition: background-color 0.4s var(--ease), color 0.4s var(--ease);
+}
+
+.iz-longread__heading.is-flash {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.iz-longread__credits {
+  margin-top: 32px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* ---------- Фото с подписью ---------- */
+
+.iz-figure {
+  margin-top: 20px;
+}
+
+.iz-figure__photo {
+  aspect-ratio: 427 / 523;
+}
+
+.iz-figure__photo--mono img {
+  filter: grayscale(1);
+  object-position: bottom;
+}
+
+.iz-figure__caption {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.iz-longread__gallery {
+  display: none;
+}
+
+/* ---------- Десктоп ---------- */
+
+@media (min-width: 1024px) {
+  .iz-longread {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    /* контент начинается в 195 от верха экрана, хедер — 146 */
+    padding: calc(48.77 * var(--u)) calc(12 * var(--u)) 0;
+  }
+
+  .iz-longread__aside {
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: calc(var(--header-height) + 40 * var(--u));
+    flex: 0 0 calc(374 * var(--u));
+  }
+
+  .iz-longread--brand .iz-longread__aside {
+    flex-basis: calc(335 * var(--u));
+  }
+
+  .iz-longread__title {
+    max-width: calc(345 * var(--u));
+    font-size: calc(50 * var(--u));
+  }
+
+  .iz-longread__place {
+    margin-top: calc(24 * var(--u));
+    font-size: max(13px, calc(22 * var(--u)));
+  }
+
+  .iz-toc {
+    position: static;
+    flex-direction: column;
+    gap: 0;
+    margin: calc(70 * var(--u)) 0 0;
+    padding: 0;
+    overflow: visible;
+    white-space: normal;
+  }
+
+  .iz-longread--brand .iz-toc {
+    margin-top: calc(24 * var(--u));
+  }
+
+  .iz-toc .iz-filters__option {
+    padding-left: 0.75em;
+  }
+
+  .iz-longread__body {
+    flex: 0 0 calc(1370 * var(--u));
+    margin-top: 0;
+  }
+
+  .iz-longread__meta {
+    flex-wrap: nowrap;
+    width: calc(875 * var(--u));
+    margin-bottom: calc(120 * var(--u));
+    font-size: max(13px, calc(22 * var(--u)));
+    line-height: calc(25 * var(--u));
+  }
+
+  .iz-longread__text {
+    font-size: max(14px, calc(22 * var(--u)));
+    line-height: 1.192;
+  }
+
+  .iz-longread__text,
+  .iz-longread__text * {
+    letter-spacing: var(--tracking-tight);
+  }
+
+  .iz-longread__text p + p {
+    margin-top: calc(40 * var(--u));
+  }
+
+  .iz-longread__credits {
+    margin-top: calc(40 * var(--u));
+    font-size: max(14px, calc(22 * var(--u)));
+  }
+
+  .iz-figure {
+    width: calc(427 * var(--u));
+    margin-top: 0;
+  }
+
+  .iz-figure__photo {
+    aspect-ratio: auto;
+    height: calc(523 * var(--u));
+  }
+
+  .iz-figure__caption {
+    margin-top: calc(12 * var(--u));
+    font-size: max(12px, calc(22 * var(--u)));
+    line-height: calc(34.65 * var(--u));
+  }
+
+  /* Статья: каждый раздел — строка «текст | фото», фото липнет в пределах раздела */
+  .iz-longread--article .iz-longread__section {
+    display: grid;
+    grid-template-columns: calc(875 * var(--u)) calc(427 * var(--u));
+    column-gap: calc(68 * var(--u));
+    align-items: start;
+  }
+
+  .iz-longread--article .iz-longread__section + .iz-longread__section {
+    margin-top: calc(40 * var(--u));
+  }
+
+  .iz-figure--sticky {
+    position: sticky;
+    top: calc(var(--header-height) + 40 * var(--u));
+  }
+
+  /* «О бренде»: текст и колонка фото независимы */
+  .iz-longread--brand .iz-longread__body {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .iz-longread__column {
+    width: calc(875 * var(--u));
+  }
+
+  .iz-longread--brand .iz-longread__meta {
+    margin-bottom: calc(116 * var(--u));
+  }
+
+  .iz-longread--brand .iz-longread__section + .iz-longread__section {
+    margin-top: calc(60 * var(--u));
+  }
+
+  .iz-figure--inline {
+    display: none;
+  }
+
+  .iz-longread__gallery {
+    display: flex;
+    flex-direction: column;
+    gap: calc(40 * var(--u));
+  }
+}

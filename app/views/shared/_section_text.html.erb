@@ -1,0 +1,9 @@
+<%# Текст раздела: жирный заголовок сразу над первым абзацем; у «введения» заголовка в тексте нет %>
+<% if section.show_heading %>
+  <h2 class="iz-longread__heading" data-toc-heading><%= section.title %></h2>
+<% else %>
+  <h2 class="iz-visually-hidden"><%= section.title %></h2>
+<% end %>
+<% section.paragraphs.each do |paragraph| %>
+  <p><%= format_paragraph(paragraph) %></p>
+<% end %>

@@ -1,0 +1,32 @@
+<% content_for :title, "Калибровка" %>
+
+<%# Лента калибровки. Пока карточку держат, по бокам появляются поля «не нравится» и «нравится»;
+    вещь, брошенная в поле, исчезает, и на её место встаёт другая — бесконечно %>
+<section class="iz-calibration" data-controller="calibration">
+  <h1 class="iz-visually-hidden">Калибровка</h1>
+  <div class="iz-calibration__columns">
+    <% in_columns(@cards.each_with_index.to_a).each do |column| %>
+      <div class="iz-calibration__column">
+        <% column.each do |item, index| %>
+          <%= render "calibration/card", item: item, order: index %>
+        <% end %>
+      </div>
+    <% end %>
+
+    <%# Поля выбора: слева — «не нравится», справа — «нравится». Запоминать выбор будем позже.
+        Лежат внутри колонок, чтобы на телефоне сердечки стояли вровень с колодой %>
+    <div class="iz-calib-zone iz-calib-zone--dislike" data-calibration-target="zone" data-choice="dislike" aria-hidden="true">
+      <%= render "calibration/heart", broken: true %>
+    </div>
+    <div class="iz-calib-zone iz-calib-zone--like" data-calibration-target="zone" data-choice="like" aria-hidden="true">
+      <%= render "calibration/heart", broken: false %>
+    </div>
+  </div>
+
+  <%# Запас вещей для замены. Внутри <template> картинки не грузятся, пока карточку не покажут %>
+  <template data-calibration-target="pool">
+    <% @pool.each do |item| %>
+      <%= render "calibration/card", item: item, order: 0 %>
+    <% end %>
+  </template>
+</section>

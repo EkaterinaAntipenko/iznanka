@@ -1,0 +1,291 @@
+/* Главная: обложка и ряд брендов. Ленту статей см. в feed.css */
+
+/* ---------- Обложка ----------
+   Десктоп: все слои стоят абсолютно, как в макете (экран 1916, блок 953 высотой).
+   Телефон: лид отдельно сверху, сцена с людьми увеличена в 1.25 раза и чуть обрезана краями. */
+
+.iz-hero {
+  --u: calc(125cqw / 1916);
+  position: relative;
+  overflow: hidden;
+  padding-top: 12px;
+}
+
+.iz-hero__lead {
+  position: relative;
+  padding: 0 var(--gutter);
+  font-size: 12px;
+  line-height: 1.25;
+  text-align: center;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.iz-hero__canvas {
+  position: relative;
+  width: calc(1916 * var(--u));
+  height: calc(953 * var(--u));
+  margin-left: -12.5cqw;
+  margin-top: 20px;
+}
+
+.iz-hero__wordmark {
+  position: absolute;
+  left: 50%;
+  top: calc(184 * var(--u));
+  transform: translateX(calc(-50% - 10.5 * var(--u)));
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: calc(362.986 * var(--u));
+  line-height: 0.74;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-box: trim-both cap alphabetic;
+}
+
+.iz-hero__person {
+  position: absolute;
+  top: calc(-9 * var(--u));
+  height: calc(912 * var(--u));
+  overflow: hidden;
+}
+
+.iz-hero__person img {
+  position: absolute;
+  max-width: none;
+}
+
+/* кадрирование — из макета */
+.iz-hero__person--1 {
+  left: calc(71.5 * var(--u));
+  width: calc(663 * var(--u));
+}
+
+.iz-hero__person--1 img {
+  left: -17.65%;
+  top: 0;
+  width: 137.56%;
+  height: 100%;
+}
+
+.iz-hero__person--2 {
+  left: calc(762.5 * var(--u));
+  width: calc(476 * var(--u));
+}
+
+.iz-hero__person--2 img {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-position: bottom;
+}
+
+.iz-hero__person--3 {
+  left: calc(1266.5 * var(--u));
+  width: calc(595 * var(--u));
+}
+
+.iz-hero__person--3 img {
+  left: -15.63%;
+  top: -5.81%;
+  width: 129.75%;
+  height: 105.81%;
+}
+
+.iz-hero__strip {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(803 * var(--u));
+  height: calc(150 * var(--u));
+  background: var(--ink);
+}
+
+.iz-hero__button {
+  position: absolute;
+  left: 50%;
+  bottom: calc(150 * var(--u) + 20px);
+  transform: translateX(-50%);
+  padding: 12px 28px;
+  background: var(--paper);
+  box-shadow: 2px 5px 8.7px rgba(0, 0, 0, 0.1);
+  font-size: 15px;
+  line-height: 1.25;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background-color 0.3s var(--ease), color 0.3s var(--ease);
+}
+
+@media (hover: hover) {
+  .iz-hero__button:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+}
+
+@media (min-width: 1024px) {
+  .iz-hero {
+    --u: calc(100cqw / 1916);
+    height: calc(953 * var(--u));
+    margin-top: calc(21.77 * var(--u));
+    padding-top: 0;
+    overflow: visible;
+  }
+
+  .iz-hero__lead {
+    position: absolute;
+    left: 50%;
+    top: calc(71 * var(--u));
+    transform: translateX(calc(-50% + 2 * var(--u)));
+    width: calc(1382 * var(--u));
+    padding: 0;
+    font-size: calc(20 * var(--u));
+    text-wrap: initial;
+  }
+
+  /* переносы строк как в макете */
+  .iz-hero__lead span {
+    display: block;
+  }
+
+  .iz-hero__canvas {
+    position: absolute;
+    inset: 0;
+    width: auto;
+    height: auto;
+    margin: 0;
+  }
+
+  .iz-hero__button {
+    top: calc(648 * var(--u));
+    bottom: auto;
+    transform: translateX(calc(-50% + 29.84 * var(--u)));
+    padding: calc(24 * var(--u)) calc(60 * var(--u));
+    font-size: calc(27.72 * var(--u));
+  }
+}
+
+/* ---------- Ряд брендов ---------- */
+
+.iz-home-brands {
+  position: relative;
+  margin-top: 56px;
+  overflow: hidden;
+}
+
+/* «БРЕНДЫ» под карточками: на телефоне — над рядом, на десктопе — внизу блока */
+.iz-home-brands__title {
+  margin: 0 0 20px 50%;
+  width: max-content;
+  transform: translateX(-50%);
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: calc(410 / 1916 * 100cqw);
+  line-height: 0.74;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-box: trim-both cap alphabetic;
+}
+
+.iz-home-brands__viewport {
+  position: relative;
+  z-index: 1;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.iz-home-brands__viewport::-webkit-scrollbar {
+  display: none;
+}
+
+.iz-home-brands__track {
+  display: flex;
+  align-items: flex-start;
+  width: max-content;
+  padding: 0 var(--gutter);
+  gap: 12px;
+}
+
+.iz-brand-card {
+  --card-w: 64vw;
+  --photo-h: calc(var(--card-w) * 347 / 279);
+  display: flex;
+  flex-direction: column;
+  width: var(--card-w);
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.iz-brand-card__number {
+  line-height: 1.136;
+}
+
+.iz-brand-card__name {
+  display: flex;
+  flex-direction: column;
+  margin-top: 28px;
+  line-height: 1.575;
+}
+
+.iz-brand-card__photo {
+  width: 100%;
+  height: var(--photo-h);
+  margin-top: 14px;
+  background: var(--plate);
+}
+
+@media (min-width: 1024px) {
+  .iz-home-brands {
+    height: calc(966 * var(--u));
+    margin-top: calc(120 * var(--u));
+    overflow: visible;
+  }
+
+  .iz-home-brands__title {
+    position: absolute;
+    left: 50%;
+    top: calc(619 * var(--u));
+    margin: 0;
+    font-size: calc(410 * var(--u));
+  }
+
+  .iz-home-brands__viewport {
+    overflow: visible;
+    margin-left: calc(10 * var(--u));
+  }
+
+  .iz-home-brands__track {
+    padding: 0;
+    gap: 0;
+  }
+
+  /* В покое карточки маленькие; при наведении плавно растут до размера центральной (525×649) */
+  .iz-brand-card {
+    --card-w: calc(279 * var(--u));
+    --photo-h: calc(347 * var(--u));
+    font-size: max(12px, calc(22 * var(--u)));
+    transition: width 0.6s var(--ease);
+  }
+
+  .iz-brand-card__number {
+    line-height: calc(25 * var(--u));
+  }
+
+  .iz-brand-card__name {
+    margin-top: calc(80 * var(--u));
+    line-height: calc(34.649 * var(--u));
+  }
+
+  .iz-brand-card__photo {
+    margin-top: calc(28 * var(--u));
+    transition: height 0.6s var(--ease);
+  }
+
+  .iz-brand-card:hover,
+  .iz-brand-card:focus-visible {
+    --card-w: calc(525 * var(--u));
+    --photo-h: calc(649 * var(--u));
+  }
+}

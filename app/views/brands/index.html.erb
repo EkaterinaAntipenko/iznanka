@@ -1,0 +1,60 @@
+<% content_for :title, "Бренды" %>
+
+<section class="iz-brands" data-controller="filter brand-list view-switch" data-view="names">
+  <aside class="iz-brands__aside">
+    <h1 class="iz-brands__title">Бренды</h1>
+    <p class="iz-brands__lead">
+      <span><%= ru_plural(@brands.size, "бренд", "бренда", "брендов") %></span>
+      <span>одежда и аксессуары</span>
+    </p>
+    <div class="iz-filters iz-filters--chips iz-brands__filters" role="group" aria-label="Фильтры по категориям вещей">
+      <% Item::CATEGORIES.each do |category, name| %>
+        <button type="button" class="iz-filters__option" aria-pressed="false"
+                data-filter-target="option" data-value="<%= category %>" data-action="filter#toggle">
+          <%= name %>
+        </button>
+      <% end %>
+    </div>
+
+    <%# Телефон: показать столбиком все названия или все картинки %>
+    <div class="iz-filters iz-brands__view" role="group" aria-label="Вид списка">
+      <button type="button" class="iz-filters__option" aria-pressed="true"
+              data-view-switch-target="option" data-action="view-switch#select" data-view-switch-view-param="names">Названия</button>
+      <button type="button" class="iz-filters__option" aria-pressed="false"
+              data-view-switch-target="option" data-action="view-switch#select" data-view-switch-view-param="images">Картинки</button>
+    </div>
+  </aside>
+
+  <%# Список: при наведении название подчёркивается, а картинки справа меняются на картинки бренда %>
+  <ul class="iz-brands__list" data-action="mouseleave->brand-list#restore">
+    <% @brands.each do |brand| %>
+      <li class="iz-brands__item" data-filter-target="card" data-topic="<%= brand.item_categories.join(" ") %>">
+        <%= link_to brand_path(brand), class: "iz-brands__link",
+                    data: { action: "mouseenter->brand-list#show focus->brand-list#show",
+                            brand_list_name_param: brand.name,
+                            brand_list_url_param: brand_path(brand),
+                            brand_list_images_param: brand.gallery_urls.to_json } do %>
+          <span class="iz-brands__name"><%= brand.name %></span>
+          <% if brand.logo.present? %>
+            <%= image_tag brand.logo.url, alt: "", class: "iz-brands__logo", loading: "lazy" %>
+          <% end %>
+        <% end %>
+      </li>
+    <% end %>
+  </ul>
+
+  <%# Две колонки картинок всех брендов, плавно едут сами. При наведении на картинку
+      вместо неё появляется подчёркнутое название бренда %>
+  <div class="iz-brands__gallery" data-brand-list-target="gallery"
+       data-action="mouseenter->brand-list#pause mouseleave->brand-list#play">
+    <% in_columns(@gallery, 2).each do |column| %>
+      <div class="iz-brands__column">
+        <div class="iz-brands__track" data-brand-list-target="track">
+          <% column.each do |tile| %>
+            <%= render "brands/tile", tile %>
+          <% end %>
+        </div>
+      </div>
+    <% end %>
+  </div>
+</section>

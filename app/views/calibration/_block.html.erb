@@ -1,0 +1,13 @@
+<section class="iz-block is-open" data-controller="accordion" data-action="click->accordion#toggle">
+  <%= image_tag "item/divider.svg", alt: "", class: "iz-block__line", width: 691, height: 1 %>
+  <div class="iz-block__row">
+    <button type="button" class="iz-block__head" aria-expanded="true" aria-controls="<%= id %>" data-accordion-target="button">
+      <span class="iz-block__number"><%= format("%02d", number) %>.</span>
+      <span class="iz-block__title"><%= title %></span>
+      <span class="iz-block__plus" aria-hidden="true">+</span>
+    </button>
+    <div class="iz-block__body" id="<%= id %>" data-accordion-target="body">
+      <div class="iz-block__inner"><%= yield %></div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,18 @@
+<%# Карточка калибровки. order — место в ленте; на телефоне ленту собирает колода,
+    и order — место в стопке (--depth ставим сразу, чтобы колода не мигнула до скрипта).
+    Карточку можно унести мышью или смахнуть пальцем вбок в поле «нравится» или «не нравится» —
+    тогда на её место встанет другая вещь %>
+<article class="iz-calib-card" style="order: <%= order %>; --depth: <%= order %>" data-item-id="<%= item.id %>"
+         data-calibration-target="card"
+         data-action="pointerdown->calibration#press click->calibration#guard:capture dragstart->calibration#prevent contextmenu->calibration#menu">
+  <%= link_to calibration_item_path(item), class: "iz-calib-card__link" do %>
+    <%= frame_image item.photo.url, alt: item.name, klass: "iz-calib-card__photo" %>
+    <h2 class="iz-calib-card__name"><%= item.name %></h2>
+  <% end %>
+  <p class="iz-calib-card__brand">
+    <%= link_to item.brand.name, brand_path(item.brand) %>
+    <% if item.brand.logo.url %>
+      <span class="iz-calib-card__logo"><%= image_tag item.brand.logo.url, alt: "", loading: "lazy" %></span>
+    <% end %>
+  </p>
+</article>

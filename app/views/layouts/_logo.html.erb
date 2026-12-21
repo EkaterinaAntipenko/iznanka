@@ -1,0 +1,9 @@
+<%# Логотип собран из слоёв макета: подложка, две «запятые» и текстура кружева по маске подложки %>
+<span class="iz-logo" data-controller="logo" data-action="mouseenter->logo#start mouseleave->logo#stop focusin->logo#start focusout->logo#stop">
+  <%= image_tag "brand/logo-plate.svg", alt: "", class: "iz-logo__plate" %>
+  <%= image_tag "brand/logo-quote-left.svg", alt: "", class: "iz-logo__quote iz-logo__quote--left" %>
+  <%= image_tag "brand/logo-quote-right.svg", alt: "", class: "iz-logo__quote iz-logo__quote--right" %>
+  <span class="iz-logo__texture" style="--logo-mask: url('<%= image_path("brand/logo-mask.svg") %>')">
+    <%= image_tag "brand/texture.webp", alt: "" %>
+  </span>
+</span>

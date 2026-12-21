@@ -1,0 +1,269 @@
+/* Страница «Бренды»: панель с фильтрами, список названий с логотипами и две колонки картинок.
+   Телефон: заголовок, фильтры и переключатель «Названия | Картинки» — столбиком
+   показываются либо все названия, либо все картинки. */
+
+.iz-brands {
+  display: flex;
+  flex-direction: column;
+  padding: 24px var(--gutter) 0;
+}
+
+.iz-brands__aside {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.iz-brands__title {
+  font-size: 34px;
+  font-weight: 400;
+  line-height: 0.904;
+  text-transform: uppercase;
+}
+
+.iz-brands__lead {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+/* переключатель вида — только на телефоне */
+.iz-brands__view {
+  flex-direction: row;
+  gap: 18px;
+  margin-top: 6px;
+}
+
+.iz-brands__view .iz-filters__option {
+  padding-left: 0;
+}
+
+.iz-brands[data-view="names"] .iz-brands__gallery,
+.iz-brands[data-view="images"] .iz-brands__list {
+  display: none;
+}
+
+/* ---------- Список ---------- */
+
+.iz-brands__list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 28px;
+}
+
+.iz-brands__item[hidden] {
+  display: none;
+}
+
+.iz-brands__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 40px;
+}
+
+.iz-brands__name {
+  letter-spacing: normal;
+  font-size: 24px;
+  line-height: 1;
+  text-transform: uppercase;
+  text-decoration: underline transparent;
+  text-decoration-thickness: max(1px, 0.05em);
+  text-underline-offset: 0.12em;
+  transition: text-decoration-color 0.3s var(--ease);
+}
+
+.iz-brands__link:hover .iz-brands__name,
+.iz-brands__link:focus-visible .iz-brands__name {
+  text-decoration-color: currentColor;
+}
+
+.iz-brands__logo {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+/* ---------- Картинки ---------- */
+
+.iz-brands__gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin-top: 28px;
+}
+
+/* на телефоне колонки сливаются в один столбик (порядок — --order у картинки) */
+.iz-brands__column,
+.iz-brands__track {
+  display: contents;
+}
+
+.iz-brand-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  order: var(--order, 0);
+}
+
+.iz-brand-tile[hidden] {
+  display: none;
+}
+
+.iz-brand-tile__photo {
+  aspect-ratio: 427 / 523;
+  background: var(--paper);
+}
+
+.iz-brand-tile__name {
+  font-size: 13px;
+  line-height: 1.15;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-decoration-thickness: max(1px, 0.06em);
+  text-underline-offset: 0.12em;
+}
+
+@media (min-width: 1024px) {
+  .iz-brands {
+    display: grid;
+    grid-template-columns: calc(335 * var(--u)) calc(496 * var(--u)) 1fr;
+    column-gap: calc(187 * var(--u));
+    align-items: start;
+    /* контент с 230 от верха экрана */
+    padding: calc(83.77 * var(--u)) calc(12 * var(--u)) 0;
+  }
+
+  .iz-brands__aside {
+    position: sticky;
+    top: calc(var(--header-height) + 40 * var(--u));
+    gap: calc(24 * var(--u));
+  }
+
+  .iz-brands__title {
+    font-size: calc(50 * var(--u));
+  }
+
+  .iz-brands__lead {
+    font-size: max(13px, calc(22 * var(--u)));
+  }
+
+  .iz-brands__filters {
+    flex-direction: column;
+  }
+
+  .iz-brands__filters .iz-filters__option {
+    padding-left: 0.75em;
+  }
+
+  .iz-brands__list {
+    order: 0;
+    gap: calc(6 * var(--u));
+    margin-top: 0;
+  }
+
+  .iz-brands__link {
+    gap: calc(24 * var(--u));
+    min-height: calc(47 * var(--u));
+  }
+
+  .iz-brands__name {
+    font-size: calc(36 * var(--u));
+  }
+
+  .iz-brands__logo {
+    width: calc(47 * var(--u));
+    height: calc(47 * var(--u));
+  }
+
+  .iz-brands__view {
+    display: none;
+  }
+
+  /* на десктопе видны и список, и картинки, переключатель не действует */
+  .iz-brands[data-view] .iz-brands__list {
+    display: flex;
+  }
+
+  .iz-brands[data-view] .iz-brands__gallery {
+    display: flex;
+  }
+
+  /* Окно с двумя колонками, которые плавно едут вверх по кругу.
+     Закреплено, как левая колонка, до конца списка брендов; высота — до низа экрана */
+  .iz-brands__gallery {
+    position: sticky;
+    top: calc(var(--header-height) + 40 * var(--u));
+    flex-direction: row;
+    justify-self: end;
+    gap: calc(10 * var(--u));
+    height: calc(100vh - var(--header-height) - 40 * var(--u));
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .iz-brands__column {
+    display: block;
+    width: calc(427 * var(--u));
+  }
+
+  .iz-brands__column:first-child {
+    padding-top: calc(150 * var(--u));
+  }
+
+  .iz-brands__track {
+    display: flex;
+    flex-direction: column;
+    gap: calc(15 * var(--u));
+    will-change: transform;
+  }
+
+  /* на десктопе картинки в колонке идут как в разметке: копии для круга — после набора */
+  .iz-brand-tile {
+    flex: none;
+    gap: 0;
+    order: 0;
+  }
+
+  /* фильтры на десктопе колонки картинок не трогают, как и раньше */
+  .iz-brand-tile[hidden] {
+    display: flex;
+  }
+
+  .iz-brand-tile__photo {
+    height: calc(523 * var(--u));
+    aspect-ratio: auto;
+    transition: opacity 0.35s var(--ease);
+  }
+
+  /* при наведении картинка исчезает, вместо неё — подчёркнутое название бренда */
+  .iz-brand-tile__name {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: calc(24 * var(--u));
+    font-size: calc(36 * var(--u));
+    line-height: 1;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 0.35s var(--ease);
+  }
+
+  .iz-brand-tile:hover .iz-brand-tile__photo,
+  .iz-brand-tile:focus-visible .iz-brand-tile__photo {
+    opacity: 0;
+  }
+
+  .iz-brand-tile:hover .iz-brand-tile__name,
+  .iz-brand-tile:focus-visible .iz-brand-tile__name {
+    opacity: 1;
+  }
+}

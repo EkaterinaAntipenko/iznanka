@@ -1,0 +1,33 @@
+<% content_for :title, @article.title %>
+
+<article class="iz-longread iz-longread--article" data-controller="toc">
+  <header class="iz-longread__aside">
+    <h1 class="iz-longread__title"><%= @article.title %></h1>
+    <%= render "shared/toc", sections: @article.sections %>
+  </header>
+
+  <div class="iz-longread__body">
+    <% @article.sections.each_with_index do |section, index| %>
+      <%# Фото держится на месте, пока на экране его раздел, дальше уезжает вместе с текстом %>
+      <section class="iz-longread__section" id="<%= section.anchor %>" data-toc-target="section">
+        <div class="iz-longread__text">
+          <% if index.zero? %>
+            <p class="iz-longread__meta">
+              <span><%= @article.topic_name %></span>
+              <time datetime="<%= @article.published_on.iso8601 %>"><%= article_long_date(@article) %></time>
+              <span><%= reading_time_label(@article) %></span>
+            </p>
+          <% end %>
+          <%= render "shared/section_text", section: section %>
+        </div>
+        <% if section.image.present? %>
+          <%= render "shared/figure", section: section, modifier: "iz-figure--sticky" %>
+        <% end %>
+      </section>
+    <% end %>
+
+    <% if @article.credits.present? %>
+      <p class="iz-longread__credits"><%= @article.credits %></p>
+    <% end %>
+  </div>
+</article>

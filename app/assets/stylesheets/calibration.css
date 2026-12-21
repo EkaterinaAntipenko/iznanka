@@ -1,0 +1,586 @@
+/* Калибровка: лента вещей (три колонки, средняя ниже) и карточка вещи
+   (галерея, «На сайт бренда», раскрывающиеся блоки). */
+
+/* ---------- Лента ---------- */
+
+.iz-calibration {
+  padding: 24px var(--gutter) 0;
+}
+
+.iz-calibration__columns {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* на телефоне одна лента по порядку калибровки (style="order") */
+.iz-calibration__column {
+  display: contents;
+}
+
+/* Карточку можно унести мышью или смахнуть пальцем вбок (calibration_controller):
+   вертикальный скролл пальцем остаётся у страницы, текст и картинки не выделяются */
+.iz-calib-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  transition: scale 0.25s var(--ease);
+}
+
+/* взятая карточка чуть приподнимается и едет поверх соседних */
+.iz-calib-card.is-dragging,
+.iz-calib-card.is-leaving {
+  position: relative;
+  z-index: 3;
+}
+
+.iz-calib-card.is-dragging {
+  scale: 1.03;
+}
+
+.iz-calib-card.is-leaving {
+  pointer-events: none;
+}
+
+/* Поля выбора: тёмные полосы по краям экрана под шапкой — слева разбитое сердечко
+   («не нравится»), справа сердечко («нравится»). Выезжают из-за края, пока карточку держат,
+   и уезжают, когда её отпускают. Взятая карточка едет поверх полей */
+.iz-calib-zone {
+  position: fixed;
+  top: var(--header-height);
+  bottom: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  background: var(--ink);
+  color: var(--paper);
+  opacity: 0;
+  pointer-events: none;
+  transition: translate 0.35s var(--ease), opacity 0.35s var(--ease);
+}
+
+.iz-calib-zone--dislike {
+  left: 0;
+  translate: -100% 0;
+}
+
+.iz-calib-zone--like {
+  right: 0;
+  translate: 100% 0;
+}
+
+.iz-calibration.is-choosing .iz-calib-zone {
+  translate: 0 0;
+  opacity: 0.86;
+}
+
+.iz-calib-zone__icon {
+  width: 30px;
+  height: auto;
+  transition: scale 0.25s var(--ease);
+}
+
+/* карточку поднесли к полю — оно темнеет, сердечко увеличивается */
+.iz-calibration.is-choosing .iz-calib-zone.is-active {
+  opacity: 1;
+}
+
+.iz-calib-zone.is-active .iz-calib-zone__icon {
+  scale: 1.4;
+}
+
+.iz-calib-card__link {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.iz-calib-card__photo {
+  aspect-ratio: 427 / 312;
+}
+
+.iz-calib-card__name {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.115;
+}
+
+.iz-calib-card__brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 40px;
+  font-size: 12px;
+  line-height: 1.0625;
+}
+
+.iz-calib-card__logo {
+  flex: none;
+  width: 40px;
+  height: 40px;
+}
+
+.iz-calib-card__logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Телефон: колода, как в Tinder. Карточки лежат стопкой одна на другой, видна верхняя;
+   её смахивают к сердечку или разбитому сердечку, и под ней уже ждёт следующая.
+   Место в стопке (--depth: 0 — верх) ставит calibration_controller */
+@media (max-width: 767.98px) {
+  .iz-calibration {
+    --deck-width: min(78vw, 340px);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: calc(100vh - var(--header-height));
+    min-height: calc(100svh - var(--header-height));
+    padding: 0;
+    /* сердечки и улетающая карточка выходят за край — страница вбок не прокручивается */
+    overflow-x: hidden;
+    overflow-x: clip;
+  }
+
+  /* колода чуть выше середины: свободное место — четверть сверху, три четверти снизу,
+     поэтому отступ над карточкой вдвое меньше, чем при выравнивании по центру */
+  .iz-calibration::before,
+  .iz-calibration::after {
+    content: "";
+    min-height: 12px;
+  }
+
+  .iz-calibration::before {
+    flex: 1;
+  }
+
+  .iz-calibration::after {
+    flex: 3;
+  }
+
+  .iz-calibration__columns {
+    position: relative;
+    display: grid;
+    justify-content: center;
+  }
+
+  /* все карточки в одной клетке сетки; под верхней — следующая, чуть меньше, остальные скрыты.
+     Место в стопке — через transform, а перетаскивание — через translate и rotate,
+     поэтому плавный переход между местами не мешает карточке ехать за пальцем */
+  .iz-calib-card {
+    grid-area: 1 / 1;
+    align-self: start;
+    z-index: calc(20 - var(--depth, 0));
+    width: var(--deck-width);
+    padding: 12px 12px 8px;
+    background: var(--paper);
+    box-shadow: 0 6px 24px rgb(0 0 0 / 0.08);
+    opacity: clamp(0, 2 - var(--depth, 0), 1);
+    transform: scale(calc(1 - min(var(--depth, 0), 1) * 0.06));
+    transform-origin: 50% 100%;
+    transition: scale 0.25s var(--ease), transform 0.35s var(--ease), opacity 0.35s var(--ease),
+      box-shadow 0.25s var(--ease);
+  }
+
+  .iz-calib-card.is-dragging,
+  .iz-calib-card.is-leaving {
+    z-index: 30;
+  }
+
+  .iz-calib-card.is-dragging {
+    box-shadow: 0 16px 40px rgb(0 0 0 / 0.16);
+  }
+
+  /* название — ровно в две строки, чтобы все карточки колоды были одной высоты */
+  .iz-calib-card__name {
+    display: -webkit-box;
+    height: calc(2 * 1.115em);
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+
+  /* сердечки — по бокам от колоды, вровень с ней, без тёмной подложки, поверх карточки */
+  .iz-calib-zone {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    z-index: 40;
+    width: calc((100% - var(--deck-width)) / 2);
+    background: none;
+    color: var(--ink);
+  }
+
+  .iz-calib-zone--dislike {
+    translate: -50% 0;
+  }
+
+  .iz-calib-zone--like {
+    translate: 50% 0;
+  }
+
+  .iz-calibration.is-choosing .iz-calib-zone {
+    opacity: 0.55;
+  }
+
+  /* белый ореол — сердечко видно и поверх тёмного фото */
+  .iz-calib-zone__icon {
+    width: 26px;
+    filter: drop-shadow(0 0 2px var(--paper)) drop-shadow(0 0 1px var(--paper));
+  }
+}
+
+@media (min-width: 768px) {
+  .iz-calibration__columns {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    align-items: start;
+  }
+
+  .iz-calibration__column {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .iz-calibration__column:nth-child(2) {
+    padding-top: 80px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .iz-calibration {
+    padding: calc(30 * var(--u)) 0 0;
+  }
+
+  .iz-calibration__columns {
+    grid-template-columns: repeat(3, calc(427 * var(--u)));
+    gap: calc(24 * var(--u));
+    width: calc(1329 * var(--u));
+    margin: 0 auto;
+  }
+
+  .iz-calibration__column {
+    gap: calc(60 * var(--u));
+  }
+
+  .iz-calibration__column:nth-child(2) {
+    padding-top: calc(160 * var(--u));
+  }
+
+  .iz-calib-card,
+  .iz-calib-card__link {
+    gap: calc(12 * var(--u));
+  }
+
+  .iz-calib-card__photo {
+    aspect-ratio: auto;
+    height: calc(312 * var(--u));
+  }
+
+  .iz-calib-card__name {
+    font-size: max(14px, calc(26 * var(--u)));
+    line-height: calc(29 * var(--u));
+  }
+
+  .iz-calib-card__brand {
+    min-height: calc(50 * var(--u));
+    font-size: max(11px, calc(16 * var(--u)));
+    line-height: calc(17 * var(--u));
+  }
+
+  .iz-calib-card__logo {
+    width: calc(50 * var(--u));
+    height: calc(50 * var(--u));
+  }
+
+  /* на десктопе поля занимают поля страницы по бокам от колонок и не закрывают карточки */
+  .iz-calib-zone {
+    width: calc(240 * var(--u));
+  }
+
+  .iz-calib-zone__icon {
+    width: calc(72 * var(--u));
+  }
+}
+
+/* ---------- Карточка вещи ---------- */
+
+.iz-item {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.iz-gallery__main {
+  aspect-ratio: 1106 / 738;
+}
+
+.iz-gallery__main img {
+  object-position: 50% 25%;
+  transition: opacity 0.25s var(--ease);
+}
+
+.iz-gallery__main img.is-changing {
+  opacity: 0;
+}
+
+.iz-gallery__thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 3px;
+  margin-top: 4px;
+}
+
+.iz-gallery__thumb {
+  aspect-ratio: 274 / 186;
+  overflow: hidden;
+  transition: opacity 0.3s var(--ease);
+}
+
+.iz-gallery__thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* фото, которое сейчас в большом окне, — полупрозрачное */
+.iz-gallery__thumb.is-active {
+  opacity: 0.4;
+}
+
+.iz-item__info {
+  display: flex;
+  flex-direction: column;
+  padding: 0 var(--gutter);
+}
+
+.iz-item__head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.iz-item__title {
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 0.889;
+}
+
+.iz-item__shop {
+  padding: 10px 17px 12px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 13px;
+  line-height: 1.0625;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: opacity 0.3s var(--ease);
+}
+
+@media (hover: hover) {
+  .iz-item__shop:hover {
+    opacity: 0.75;
+  }
+}
+
+.iz-item__brand {
+  margin-top: 14px;
+  font-size: 12px;
+  line-height: 1.0625;
+  text-transform: uppercase;
+}
+
+.iz-item__brand a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.iz-item__blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-top: 28px;
+}
+
+/* ---------- Раскрывающийся блок ---------- */
+
+.iz-block {
+  cursor: pointer;
+}
+
+.iz-block__line {
+  display: block;
+  width: 100%;
+  height: 1px;
+}
+
+.iz-block__row {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.iz-block__head {
+  display: flex;
+  align-items: baseline;
+  gap: 18px;
+  width: 100%;
+  text-align: left;
+}
+
+.iz-block__number {
+  flex: none;
+  width: 2em;
+  font-size: 14px;
+}
+
+.iz-block__title {
+  font-size: 18px;
+  line-height: 1.115;
+  text-transform: uppercase;
+}
+
+/* «+» у закрытого блока, при раскрытии исчезает */
+.iz-block__plus {
+  margin-left: auto;
+  font-size: 22px;
+  line-height: 1;
+  transition: opacity 0.3s var(--ease), transform 0.3s var(--ease);
+}
+
+.iz-block.is-open .iz-block__plus {
+  opacity: 0;
+  transform: rotate(45deg);
+}
+
+/* высота плавно схлопывается до нуля */
+.iz-block__body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.45s var(--ease);
+}
+
+.iz-block.is-open .iz-block__body {
+  grid-template-rows: 1fr;
+}
+
+.iz-block__inner {
+  min-height: 0;
+  overflow: hidden;
+  font-size: 15px;
+  line-height: 1.192;
+  letter-spacing: var(--tracking-tight);
+}
+
+@media (min-width: 1024px) {
+  .iz-item {
+    flex-direction: row;
+    align-items: center;
+    gap: calc(42 * var(--u));
+    padding: 0 calc(12 * var(--u));
+  }
+
+  .iz-gallery {
+    flex: 0 0 calc(1106 * var(--u));
+  }
+
+  .iz-gallery__main {
+    aspect-ratio: auto;
+    height: calc(738 * var(--u));
+  }
+
+  .iz-gallery__thumbs {
+    grid-template-columns: repeat(4, calc(274 * var(--u)));
+    gap: calc(3 * var(--u));
+    margin-top: calc(4 * var(--u));
+  }
+
+  .iz-gallery__thumb {
+    aspect-ratio: auto;
+    height: calc(186 * var(--u));
+  }
+
+  .iz-item__info {
+    flex: 0 0 calc(702 * var(--u));
+    padding: 0;
+  }
+
+  .iz-item__head {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(89 * var(--u));
+    width: calc(691 * var(--u));
+  }
+
+  .iz-item__title {
+    max-width: calc(427 * var(--u));
+    font-size: calc(36 * var(--u));
+    line-height: calc(32 * var(--u));
+  }
+
+  .iz-item__shop {
+    padding: calc(10 * var(--u)) calc(17 * var(--u)) calc(14 * var(--u));
+    font-size: max(11px, calc(16 * var(--u)));
+    line-height: calc(17 * var(--u));
+  }
+
+  .iz-item__brand {
+    margin-top: calc(12 * var(--u));
+    font-size: max(11px, calc(16 * var(--u)));
+  }
+
+  .iz-item__blocks {
+    gap: calc(99 * var(--u));
+    margin-top: calc(26 * var(--u));
+  }
+
+  .iz-block__line {
+    width: calc(691 * var(--u));
+  }
+
+  /* номер и название слева (306), текст справа (396) */
+  .iz-block__row {
+    display: grid;
+    grid-template-columns: calc(306 * var(--u)) calc(396 * var(--u));
+    gap: 0;
+    align-items: start;
+  }
+
+  .iz-block__head {
+    gap: calc(25 * var(--u));
+    padding-right: calc(24 * var(--u));
+  }
+
+  .iz-block__number {
+    width: calc(29 * var(--u));
+    font-size: max(12px, calc(22 * var(--u)));
+    line-height: calc(25 * var(--u));
+  }
+
+  .iz-block__title {
+    font-size: max(14px, calc(26 * var(--u)));
+    line-height: calc(29 * var(--u));
+  }
+
+  .iz-block__plus {
+    font-size: calc(30 * var(--u));
+  }
+
+  .iz-block__inner {
+    font-size: max(13px, calc(22 * var(--u)));
+  }
+}

@@ -1,0 +1,53 @@
+/* Свой курсор: точка с mix-blend-mode: difference — на белом она чёрная,
+   на чёрном белая. Включается только на устройствах с мышью (класс ставит cursor_controller). */
+
+.iz-cursor {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  html.has-cursor,
+  html.has-cursor * {
+    cursor: none !important;
+  }
+
+  .iz-cursor {
+    --size: 14px;
+    display: block;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 1000;
+    width: var(--size);
+    height: var(--size);
+    margin: calc(var(--size) / -2) 0 0 calc(var(--size) / -2);
+    border-radius: 50%;
+    background: #fff;
+    mix-blend-mode: difference;
+    pointer-events: none;
+    opacity: 0;
+    /* Позиция — в translate, а не в transform: браузер применяет scale поверх
+       transform, и сдвиг до курсора тоже умножался бы на 4.3 — точка улетала.
+       translate применяется последним, поэтому раздувание идёт вокруг центра точки. */
+    translate: -100px -100px;
+    transition: scale 0.35s var(--ease), opacity 0.2s linear;
+    will-change: translate;
+  }
+
+  html.has-cursor .iz-cursor {
+    opacity: 1;
+  }
+
+  /* над ссылками и кнопками точка плавно раздувается */
+  .iz-cursor.is-hovering {
+    scale: 4.3;
+  }
+
+  .iz-cursor.is-pressed {
+    scale: 0.7;
+  }
+
+  .iz-cursor.is-hovering.is-pressed {
+    scale: 3.6;
+  }
+}

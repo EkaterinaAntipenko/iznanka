@@ -1,0 +1,11 @@
+<%# Три колонки карточек. На десктопе колонки скроллятся с разной скоростью (parallax_controller) %>
+<div class="iz-columns <%= local_assigns[:modifier] %>" data-controller="parallax" data-filter-target="columns">
+  <% in_columns(articles).each_with_index do |column, column_index| %>
+    <div class="iz-columns__column" data-parallax-target="column" data-filter-target="column">
+      <% column.each do |article| %>
+        <%= render "articles/card", article: article, index: articles.index(article) %>
+      <% end %>
+    </div>
+  <% end %>
+  <p class="iz-columns__empty" data-filter-target="empty" hidden>По этим темам пока нет материалов</p>
+</div>

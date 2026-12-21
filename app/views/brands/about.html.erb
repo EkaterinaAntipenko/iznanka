@@ -1,0 +1,42 @@
+<% content_for :title, "#{@brand.name} — о бренде" %>
+
+<article class="iz-longread iz-longread--brand" data-controller="toc">
+  <header class="iz-longread__aside">
+    <h1 class="iz-longread__title"><%= @brand.name %></h1>
+    <p class="iz-longread__place">
+      <% if @brand.city.present? %><span><%= @brand.city %></span><% end %>
+      <% if @brand.category.present? %><span><%= @brand.category %></span><% end %>
+    </p>
+    <%= render "shared/toc", sections: @sections %>
+  </header>
+
+  <div class="iz-longread__body">
+    <div class="iz-longread__column">
+      <% if @brand.founder.present? || @brand.aesthetic.present? %>
+        <p class="iz-longread__meta">
+          <% if @brand.founder.present? %><span>основатель: <%= @brand.founder %></span><% end %>
+          <% if @brand.aesthetic.present? %><span>Эстетика: <%= @brand.aesthetic %></span><% end %>
+        </p>
+      <% end %>
+
+      <% @sections.each do |section| %>
+        <section class="iz-longread__section" id="<%= section.anchor %>" data-toc-target="section">
+          <div class="iz-longread__text">
+            <%= render "shared/section_text", section: section %>
+          </div>
+          <%# на телефоне фото стоит сразу под своим разделом %>
+          <% if section.image.present? %>
+            <%= render "shared/figure", section: section, modifier: "iz-figure--inline" %>
+          <% end %>
+        </section>
+      <% end %>
+    </div>
+
+    <%# на десктопе фото идут отдельной колонкой справа, как в макете %>
+    <div class="iz-longread__gallery">
+      <% @sections.select { |section| section.image.present? }.each do |section| %>
+        <%= render "shared/figure", section: section %>
+      <% end %>
+    </div>
+  </div>
+</article>

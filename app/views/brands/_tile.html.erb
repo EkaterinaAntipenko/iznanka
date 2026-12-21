@@ -1,0 +1,7 @@
+<%# --order — порядок картинок, когда на телефоне колонки сливаются в один столбик;
+    data-topic — категории вещей бренда для фильтров %>
+<%= link_to url, class: "iz-brand-tile", style: "--order: #{order}",
+            data: { filter_target: "card", topic: topic } do %>
+  <%= frame_image image, klass: "iz-brand-tile__photo" %>
+  <span class="iz-brand-tile__name"><%= name %></span>
+<% end %>

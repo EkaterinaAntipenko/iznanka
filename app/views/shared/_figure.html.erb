@@ -1,0 +1,8 @@
+<%# Фото раздела с подписью %>
+<figure class="iz-figure <%= local_assigns[:modifier] %>">
+  <%= frame_image section.image.url, alt: section.caption.to_s, contain: section.image_contain,
+                  klass: ["iz-figure__photo", ("iz-figure__photo--mono" if section.image_mono)] %>
+  <% if section.caption.present? %>
+    <figcaption class="iz-figure__caption"><%= section.caption %></figcaption>
+  <% end %>
+</figure>

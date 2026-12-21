@@ -1,0 +1,8 @@
+<%# Оглавление: клик скроллит к разделу и подсвечивает заголовок, при скролле тире
+    переходит к разделу посередине экрана (toc_controller). На телефоне — липкая строка сверху %>
+<nav class="iz-toc iz-filters" aria-label="Оглавление" data-toc-target="nav">
+  <% sections.select(&:in_toc).each_with_index do |section, index| %>
+    <a href="#<%= section.anchor %>" class="iz-filters__option<%= ' is-active' if index.zero? %>"
+       data-toc-target="link" data-action="toc#go"><%= section.toc_label %></a>
+  <% end %>
+</nav>
