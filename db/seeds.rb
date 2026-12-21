@@ -17,7 +17,7 @@ def data(name)
 end
 
 def clean_db
-  [Section, ItemPhoto, Item, Article, Brand].each(&:destroy_all)
+  [ Section, ItemPhoto, Item, Article, Brand ].each(&:destroy_all)
   puts "База очищена"
 end
 
@@ -314,11 +314,11 @@ FULL_TEXT = { "matvey-baranov-i-pravo-na-nerovnyy-kray" => MONUMENT_ARTICLE_SECT
 
 # Текст статьи — одним разделом без заголовка, в конце — источники ссылками
 def article_sections(attrs)
-  text = FULL_TEXT.fetch(attrs["slug"]) { [{ title: "введение", show_heading: false, body: attrs["body"] }] }
+  text = FULL_TEXT.fetch(attrs["slug"]) { [ { title: "введение", show_heading: false, body: attrs["body"] } ] }
   return text if attrs["sources"].blank?
 
   sources = attrs["sources"].map { |source| "[#{source["title"]}](#{source["url"]})" }.join("\n")
-  text + [{ title: "Источники", body: sources }]
+  text + [ { title: "Источники", body: sources } ]
 end
 
 def create_articles

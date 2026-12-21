@@ -31,7 +31,7 @@ class Item < ApplicationRecord
   # Фото для галереи карточки: отдельные фото вещи, а если их нет — основное
   def gallery_urls
     urls = photos.map { |photo| photo.image.url }
-    urls = [photo.url, model_photo.url] if urls.empty?
+    urls = [ photo.url, model_photo.url ] if urls.empty?
     urls.compact
   end
 

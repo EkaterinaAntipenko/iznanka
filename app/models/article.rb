@@ -37,6 +37,6 @@ class Article < ApplicationRecord
   # Время чтения — по числу слов во всех разделах; разделы пересчитывают его сами при сохранении
   def refresh_reading_time!
     words = sections.pluck(:body).sum { |body| body.to_s.split.size }
-    update_column(:reading_time, [(words / WORDS_PER_MINUTE.to_f).ceil, 1].max)
+    update_column(:reading_time, [ (words / WORDS_PER_MINUTE.to_f).ceil, 1 ].max)
   end
 end

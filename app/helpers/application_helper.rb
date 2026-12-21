@@ -8,7 +8,7 @@ module ApplicationHelper
   # Пункт шапки и мобильного меню; активный раздел подчёркивается (см. header.css)
   def nav_link(title, path, section:, klass: "iz-header__link")
     active = current_section == section
-    link_to title, path, class: [klass, ("is-active" if active)],
+    link_to title, path, class: [ klass, ("is-active" if active) ],
                          aria: { current: (active ? "page" : nil) }
   end
 
@@ -46,9 +46,9 @@ module ApplicationHelper
   def frame_image(url, alt: "", contain: false, klass: nil, loading: "lazy", **options)
     # картинки пока нет — рамка заливается текстурой, как подложка лого
     if url.blank?
-      options[:style] = ["--frame-texture: url('#{image_path("brand/texture.webp")}')", options[:style]].compact.join("; ")
+      options[:style] = [ "--frame-texture: url('#{image_path("brand/texture.webp")}')", options[:style] ].compact.join("; ")
     end
-    tag.div(class: ["iz-frame", ("iz-frame--contain" if contain), ("iz-frame--empty" if url.blank?), klass], **options) do
+    tag.div(class: [ "iz-frame", ("iz-frame--contain" if contain), ("iz-frame--empty" if url.blank?), klass ], **options) do
       image_tag(url, alt: alt, loading: loading, decoding: "async") if url.present?
     end
   end

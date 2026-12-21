@@ -27,7 +27,7 @@ class Brand < ApplicationRecord
   # у копий разные — поэтому повторы ищем по содержимому файлов
   def gallery_urls
     @gallery_urls ||= begin
-      uploads = [cover, *sections.map(&:image), *items.map(&:model_photo), *items.map(&:photo)].select(&:url)
+      uploads = [ cover, *sections.map(&:image), *items.map(&:model_photo), *items.map(&:photo) ].select(&:url)
       uploads.uniq { |upload| fingerprint(upload) }.map(&:url)
     end
   end

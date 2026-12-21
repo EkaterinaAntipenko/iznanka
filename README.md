@@ -2,7 +2,7 @@
 
 Медиа о малых российских брендах неформальной одежды: сайт на Rails и API только для чтения для мини-аппа ВКонтакте. Мини-апп — отдельный репозиторий [iznanka-miniapp](https://github.com/EkaterinaAntipenko/iznanka-miniapp).
 
-Ruby 4.0.6, Rails 8.1, SQLite, Propshaft, importmap, Turbo, Stimulus, CarrierWave, Jbuilder, rack-cors.
+Ruby 4.0.10, Rails 8.1, SQLite, Propshaft, importmap, Turbo, Stimulus, CarrierWave, Jbuilder, rack-cors.
 
 ## Как запустить
 

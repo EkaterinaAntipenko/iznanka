@@ -21,6 +21,6 @@ class CreateItems < ActiveRecord::Migration[8.1]
       t.timestamps
     end
     add_index :items, :slug, unique: true
-    add_index :items, [:brand_id, :position]
+    add_index :items, [ :brand_id, :position ]
   end
 end
