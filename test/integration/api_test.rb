@@ -104,6 +104,10 @@ class ApiTest < ActionDispatch::IntegrationTest
     get "/api/v1/brands", headers: { "Origin" => "http://localhost:5173" }
     assert_equal "http://localhost:5173", response.headers["access-control-allow-origin"]
 
+    # тот же мини-апп по https (yarn vk) — так его открывают внутри ВКонтакте
+    get "/api/v1/brands", headers: { "Origin" => "https://localhost:5173" }
+    assert_equal "https://localhost:5173", response.headers["access-control-allow-origin"]
+
     get "/api/v1/brands", headers: { "Origin" => "http://evil.example" }
     assert_nil response.headers["access-control-allow-origin"]
   end
