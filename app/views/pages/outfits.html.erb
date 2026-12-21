@@ -1,8 +1,7 @@
-<% content_for :title, "Аутфиты" %>
-<section class="iz-page">
-  <h1 class="iz-page__title">Аутфиты</h1>
-  <div class="iz-page__text">
-    <p>Здесь будут образы из вещей российских брендов: как их носят и с чем сочетают.</p>
-    <p>Раздел готовится — пока загляните в <%= link_to "статьи", articles_path %> или <%= link_to "калибровку", calibration_path %>.</p>
-  </div>
+<% content_for :title, "Страница не найдена" %>
+<%# Раздел «Аутфиты» пока не готов — показываем 404 %>
+<section class="iz-404" aria-labelledby="not-found-title">
+  <h1 class="iz-404__code" id="not-found-title">404</h1>
+  <p class="iz-404__text">Такой страницы пока нет</p>
+  <%= link_to "На главную →", root_path, class: "iz-404__link" %>
 </section>

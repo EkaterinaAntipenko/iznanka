@@ -1,4 +1,4 @@
-/* Простые страницы: аутфиты, о медиа, предложить бренд, контакты, стайлгайд */
+/* Простые страницы: о медиа, предложить бренд, контакты, стайлгайд и 404 (на месте «Аутфитов») */
 
 .iz-page {
   display: flex;
@@ -80,6 +80,39 @@
   text-transform: uppercase;
 }
 
+/* 404: огромная жирная цифра посередине экрана, под ней — подпись и ссылка на главную */
+.iz-404 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-height: calc(100vh - var(--header-height));
+  min-height: calc(100svh - var(--header-height));
+  padding: 48px var(--gutter);
+  text-align: center;
+}
+
+.iz-404__code {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 44vw;
+  line-height: 0.8;
+  letter-spacing: var(--tracking-tight);
+}
+
+.iz-404__text {
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.iz-404__link {
+  font-size: 14px;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 @media (min-width: 1024px) {
   .iz-page {
     gap: calc(40 * var(--u));
@@ -109,5 +142,22 @@
 
   .iz-styleguide__card {
     font-size: calc(36 * var(--u));
+  }
+
+  .iz-404 {
+    gap: calc(32 * var(--u));
+    padding: calc(80 * var(--u)) 0;
+  }
+
+  .iz-404__code {
+    font-size: calc(640 * var(--u));
+  }
+
+  .iz-404__text {
+    font-size: max(14px, calc(22 * var(--u)));
+  }
+
+  .iz-404__link {
+    font-size: max(12px, calc(18 * var(--u)));
   }
 }
